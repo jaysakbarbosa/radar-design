@@ -278,7 +278,9 @@
    "location": "Dingle, Irlanda",
    "name": "Animation Dingle Film Festival 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animação",
     "curtas",
@@ -731,7 +733,9 @@
    "location": "online",
    "name": "Clio Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "advertising",
     "creative",
@@ -1023,7 +1027,9 @@
    "location": "Belo Horizonte, Brasil",
    "name": "Prêmio Design Femur 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "moveleiro",
     "design de produto",
@@ -1067,7 +1073,10 @@
    "location": "Hyères, França",
    "name": "Design Parade 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "furniture",
     "design festival",
@@ -1087,7 +1096,9 @@
    "location": "Curitiba, Brasil",
    "name": "Design Sprint Workshop – Digital Product Design",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "design sprint",
     "product",
@@ -1372,7 +1383,11 @@
    "location": "Czech Republic (online submission)",
    "name": "Fest Anča 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "short film",
     "animation",
@@ -1392,7 +1407,10 @@
    "location": "Dresden, Germany",
    "name": "Filmfest Dresden – International Short Film Festival",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "short film",
     "animation",
@@ -2579,7 +2597,11 @@
    "location": "Belo Horizonte, Brasil",
    "name": "Product Design Summit Brazil 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "product",
     "design",
@@ -3041,7 +3063,10 @@
    "location": "Switzerland (online submission)",
    "name": "Swiss Design Awards 2027 – Open Call",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "graphic design",
     "branding",
@@ -3081,7 +3106,11 @@
    "location": "HOOD, Lisboa, Portugal",
    "name": "User Experience 101 Workshop",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "UX",
     "Design Systems",
@@ -3101,7 +3130,10 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "UX Brazil Conference 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "ux",
     "research",
@@ -3142,7 +3174,11 @@
    "location": "online",
    "name": "UX Design Awards 2026",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "ux",
     "interaction",
@@ -3324,7 +3360,10 @@
    "location": "Porto Alegre, Brasil",
    "name": "World Usability Day Brazil 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "usability",
     "ux",
