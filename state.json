@@ -119,7 +119,8 @@
    "name": "AIA New York Design Awards 2026",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -141,7 +142,8 @@
    "name": "AIANY Design Awards 2027 (deadline announced for 2026)",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -385,7 +387,8 @@
    "parent_conference": "Stockholm Furniture Fair",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "furniture",
@@ -886,31 +889,6 @@
    ],
    "url": "https://www.creativelunchclub.com/guide/motion-design"
   },
-  "date2027|call|": {
-   "acronym": "DATE 2027",
-   "category": "uiux",
-   "deadline": "2026-11-29",
-   "deadline_type": "submission",
-   "event_date": "2027-01-10",
-   "fee": "null",
-   "id": 11,
-   "kind": "call",
-   "location": "online",
-   "name": "DATE 2027 – Design, Architecture, Technology & Engineering Conference",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design",
-    "technology",
-    "engineering",
-    "uiux"
-   ],
-   "url": "https://www.date-conference.com/call-for-papers"
-  },
   "dealab2026|competition|lab design c": {
    "acronym": "DEA Lab 2026",
    "category": "grafico",
@@ -1030,7 +1008,8 @@
    "name": "Prêmio Design Femur 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "moveleiro",
@@ -1303,37 +1282,15 @@
    "location": "online",
    "name": "SIGCHI EICS 2027",
    "parent_conference": "SIGCHI",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "engineering interactive systems",
     "usabilidade",
     "UX"
    ],
    "url": "https://sigchi.org/conferences/upcoming"
-  },
-  "eystudioair2027|grant|": {
-   "acronym": "Ey!Studio AiR 2027",
-   "category": "produto",
-   "deadline": "2026-11-30",
-   "deadline_type": "grant",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 94,
-   "kind": "grant",
-   "location": "Madrid, Espanha",
-   "name": "Ey!Studio AiR Residency 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "residency",
-    "art",
-    "design"
-   ],
-   "url": "https://www.eystudioart.com/residencias/open-call"
   },
   "faculdademlis2027|workshop|": {
    "acronym": "Faculdade Méliès 2027",
@@ -1374,30 +1331,6 @@
     "graphic"
    ],
    "url": "https://www.artjobs.com/open-calls/call-entries/united-states-international/83995/2027-tokyo-design-awards"
-  },
-  "festana2027|event|": {
-   "acronym": "Fest Anča 2027",
-   "category": "motion",
-   "deadline": "2026-11-30",
-   "deadline_type": "early_bird",
-   "event_date": "2027-06-29",
-   "fee": "gratuito",
-   "id": 141,
-   "kind": "event",
-   "location": "Czech Republic (online submission)",
-   "name": "Fest Anča 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "short film",
-    "animation",
-    "music video"
-   ],
-   "url": "https://www.instagram.com/p/DfIURglkVCK"
   },
   "filmfestdresden2027|event|": {
    "acronym": "Filmfest Dresden 2027",
@@ -1578,7 +1511,8 @@
    "name": "AI Creative – Graphis Awards",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "artificial intelligence",
@@ -1599,7 +1533,8 @@
    "name": "Graphis AI Creative Competition 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "graphic design",
@@ -1834,30 +1769,6 @@
     "design"
    ],
    "url": "https://ad-c.org"
-  },
-  "ichccid2027|event|": {
-   "acronym": "ICHCCID 2027",
-   "category": "uiux",
-   "deadline": "2026-11-30",
-   "deadline_type": "submission",
-   "event_date": "2027-02-11",
-   "fee": "valor aproximado",
-   "id": 76,
-   "kind": "event",
-   "location": "Maceió, Brasil",
-   "name": "International Conference on Human-Centered Computing and Interface Design (ICHCCID 2027)",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "human-centered computing",
-    "interface design",
-    "usabilidade"
-   ],
-   "url": "https://conferencealerts.co.in/event/101569818"
   },
   "ichci2027|event|": {
    "acronym": "ICHCI 2027",
@@ -2130,30 +2041,6 @@
    ],
    "url": "https://intdesignaward.com/int-interior-design-awards-2027-call-for-entries-now-open"
   },
-  "ixdacompetition2026|competition|": {
-   "acronym": "IxDA Competition 2026",
-   "category": "uiux",
-   "deadline": "2026-11-30",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": null,
-   "id": 18,
-   "kind": "competition",
-   "location": "Savannah, USA",
-   "name": "IxDA Global Student Interaction Design Competition",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "interaction design",
-    "student",
-    "competition"
-   ],
-   "url": "https://www.designative.info/tag/interaction-designer/page/5"
-  },
   "ixdasopaulo2027|event|": {
    "acronym": "IxDA São Paulo 2027",
    "category": "uiux",
@@ -2166,7 +2053,9 @@
    "location": "São Paulo, Brasil",
    "name": "Interaction Design Conference (IxDA) São Paulo 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "interaction",
     "ux",
@@ -2593,31 +2482,6 @@
    ],
    "url": "https://www.awardwatch.net/competitions/one-show-design-branding-2027"
   },
-  "pdsbrazil2027|event|": {
-   "acronym": "PDS Brazil 2027",
-   "category": "produto",
-   "deadline": "2026-11-30",
-   "deadline_type": "registration",
-   "event_date": "2027-04-05",
-   "fee": "valor aproximado",
-   "id": 126,
-   "kind": "event",
-   "location": "Belo Horizonte, Brasil",
-   "name": "Product Design Summit Brazil 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "product",
-    "design",
-    "ui",
-    "ux"
-   ],
-   "url": "https://productdesignsummit.com/brazil-2027"
-  },
   "pentawards2027|competition|": {
    "acronym": "Pentawards 2027",
    "category": "grafico",
@@ -2818,30 +2682,6 @@
     "negócios"
    ],
    "url": "https://www.rio2c.com"
-  },
-  "riowebfest2026|call|": {
-   "acronym": "Rio Webfest 2026",
-   "category": "motion",
-   "deadline": "2026-11-30",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 106,
-   "kind": "call",
-   "location": "Rio de Janeiro, Brazil",
-   "name": "Rio Webfest 2026 – Open Call",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "web animation",
-    "motion graphics",
-    "digital media"
-   ],
-   "url": "https://caisdeoportunidades.com.br/chamadas/festivais-de-animacao"
   },
   "salonedelmobile2027|event|": {
    "acronym": "Salone del Mobile 2027",
@@ -3073,7 +2913,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "graphic design",
@@ -3101,30 +2942,6 @@
     "graphic design"
    ],
    "url": "https://www.artjobs.com/open-calls/call-entries/united-states-international/83995/2027-tokyo-design-awards"
-  },
-  "ux1012026|workshop|": {
-   "acronym": "UX101 2026",
-   "category": "uiux",
-   "deadline": "2026-11-30",
-   "deadline_type": "registration",
-   "event_date": "2026-11-30",
-   "fee": "€220/€850",
-   "id": 122,
-   "kind": "workshop",
-   "location": "HOOD, Lisboa, Portugal",
-   "name": "User Experience 101 Workshop",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "UX",
-    "Design Systems",
-    "Figma"
-   ],
-   "url": "https://www.thestarter.io/user-experience-101"
   },
   "uxbrazil2027|event|": {
    "acronym": "UX Brazil 2027",
@@ -3170,30 +2987,6 @@
     "student projects"
    ],
    "url": "https://www.awardwatch.net/competitions/ux-design-awards-2027-autumn"
-  },
-  "uxdesignawards2026|competition|": {
-   "acronym": "UX Design Awards 2026",
-   "category": "uiux",
-   "deadline": "2026-11-30",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "null",
-   "id": 155,
-   "kind": "competition",
-   "location": "online",
-   "name": "UX Design Awards 2026",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "ux",
-    "interaction",
-    "digital"
-   ],
-   "url": "https://ux-design-awards.com/enter/dates"
   },
   "uxdesignawards2027|competition|": {
    "acronym": "UX Design Awards 2027",
