@@ -82,30 +82,6 @@
    ],
    "url": "https://adobe.com/events/xd-speaker-call-2027"
   },
-  "ai2027|event|": {
-   "acronym": "AI 2027",
-   "category": "uiux",
-   "deadline": "2026-12-01",
-   "deadline_type": "registration",
-   "event_date": "2026-12-01",
-   "fee": "null",
-   "id": 14,
-   "kind": "event",
-   "location": "online",
-   "name": "AI 2027 Conference – Designing AI Experiences",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "ai",
-    "ux",
-    "design"
-   ],
-   "url": "https://smashingconf.com/ai-2027-conference/speakers"
-  },
   "aianydesignawards2026|competition|": {
    "acronym": "AIANY Design Awards 2026",
    "category": "grafico",
@@ -282,7 +258,8 @@
    "name": "Animation Dingle Film Festival 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "animação",
@@ -697,7 +674,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "cenic design",
@@ -903,7 +881,8 @@
    "parent_conference": "Lab Design Conference",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "laboratory",
@@ -986,7 +965,8 @@
    "parent_conference": "Lab Design Conference",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "design",
@@ -1018,31 +998,6 @@
    ],
    "url": "httpshttps://emobile.com.br/site/design-e-decoracao/premio-design-femur-prorroga-prazo-de-inscricoes"
   },
-  "designmiami2026|event|": {
-   "acronym": "Design Miami 2026",
-   "category": "moveis",
-   "deadline": "2026-12-01",
-   "deadline_type": "registration",
-   "event_date": "2026-12-01",
-   "fee": null,
-   "id": 98,
-   "kind": "event",
-   "location": "Miami Beach, United States",
-   "name": "Design Miami 2026",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design",
-    "art",
-    "furniture",
-    "interior"
-   ],
-   "url": "https://designmiami.com"
-  },
   "designparade2027|event|": {
    "acronym": "Design Parade 2027",
    "category": "moveis",
@@ -1057,7 +1012,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "furniture",
@@ -1168,29 +1124,6 @@
     "usabilidade"
    ],
    "url": "https://www.mergo.com.br/eventos/dexconf"
-  },
-  "dice2026|competition|": {
-   "acronym": "DICE 2026",
-   "category": "grafico",
-   "deadline": "2026-12-01",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 51,
-   "kind": "competition",
-   "location": "online",
-   "name": "Design Incubation Communication Design Educators Awards 2026",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "communication",
-    "education"
-   ],
-   "url": "https://designincubation.com/category/call-for-submissions"
   },
   "dutchdesignweek2027|event|": {
    "acronym": "Dutch Design Week 2027",
@@ -1331,30 +1264,6 @@
     "graphic"
    ],
    "url": "https://www.artjobs.com/open-calls/call-entries/united-states-international/83995/2027-tokyo-design-awards"
-  },
-  "filmfestdresden2027|event|": {
-   "acronym": "Filmfest Dresden 2027",
-   "category": "motion",
-   "deadline": "2026-12-01",
-   "deadline_type": "submission",
-   "event_date": "2027-04-13",
-   "fee": "valor aproximado",
-   "id": 142,
-   "kind": "event",
-   "location": "Dresden, Germany",
-   "name": "Filmfest Dresden – International Short Film Festival",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "short film",
-    "animation",
-    "festival"
-   ],
-   "url": "https://www.animation-festivals.com/animation-film-festivals-2027"
   },
   "floripadesigndays2027|event|": {
    "acronym": "Floripa Design Days 2027",
@@ -1543,30 +1452,6 @@
    ],
    "url": "https://graphis.com"
   },
-  "graphisdesign2027photography|competition|": {
-   "acronym": "Graphis Design 2027 Photography",
-   "category": "grafico",
-   "deadline": "2026-12-01",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": null,
-   "id": 63,
-   "kind": "competition",
-   "location": "New York, USA",
-   "name": "Graphis Design Annual 2027 – Photography Category",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "photography",
-    "graphic",
-    "visual"
-   ],
-   "url": "https://graphis.com"
-  },
   "graphisdesign2028|competition|": {
    "acronym": "Graphis Design 2028",
    "category": "grafico",
@@ -1606,29 +1491,6 @@
     "photography"
    ],
    "url": "https://graphis.com/competitions/call-for-entries"
-  },
-  "graphisphoto2027|competition|": {
-   "acronym": "Graphis Photo 2027",
-   "category": "grafico",
-   "deadline": "2026-12-01",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "$90.00",
-   "id": 62,
-   "kind": "competition",
-   "location": "online",
-   "name": "Graphis Design Annual 2027 – Photography Category",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "photography",
-    "graphic design"
-   ],
-   "url": "https://graphis.com"
   },
   "graphisposter2028|competition|": {
    "acronym": "Graphis Poster 2028",
@@ -1769,30 +1631,6 @@
     "design"
    ],
    "url": "https://ad-c.org"
-  },
-  "ichci2027|event|": {
-   "acronym": "ICHCI 2027",
-   "category": "uiux",
-   "deadline": "2026-12-01",
-   "deadline_type": "submission",
-   "event_date": "2027-03-04",
-   "fee": "valor aproximado",
-   "id": 75,
-   "kind": "event",
-   "location": "Rio de Janeiro, Brasil",
-   "name": "International Conference on Human Computer Interaction (ICHCI 2027)",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "human-computer interaction",
-    "usabilidade",
-    "design de interação"
-   ],
-   "url": "https://conferenceindex.org/conferences/human-computer-interaction/brazil"
   },
   "icuxde2027|event|": {
    "acronym": "ICUXDE 2027",
@@ -2942,30 +2780,6 @@
     "graphic design"
    ],
    "url": "https://www.artjobs.com/open-calls/call-entries/united-states-international/83995/2027-tokyo-design-awards"
-  },
-  "uxbrazil2027|event|": {
-   "acronym": "UX Brazil 2027",
-   "category": "uiux",
-   "deadline": "2026-12-01",
-   "deadline_type": "registration",
-   "event_date": "2027-02-10",
-   "fee": "gratuito",
-   "id": 125,
-   "kind": "event",
-   "location": "Rio de Janeiro, Brasil",
-   "name": "UX Brazil Conference 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "ux",
-    "research",
-    "design"
-   ],
-   "url": "https://uxbrazil.com/2027"
   },
   "uxdaautumn2027|competition|": {
    "acronym": "UXDA Autumn 2027",
