@@ -1035,7 +1035,8 @@
    "name": "Design Sprint Workshop – Digital Product Design",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "design sprint",
@@ -2978,7 +2979,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "usability",
