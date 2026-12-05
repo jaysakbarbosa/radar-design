@@ -223,7 +223,9 @@
    "location": "online",
    "name": "Design Awards 2027 (AIA ROC)",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "architecture",
     "design"
@@ -1572,7 +1574,11 @@
    "location": "Belo Horizonte, Brasil",
    "name": "Prêmio Design FEMUR 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "furniture",
     "industrial",
@@ -1592,7 +1598,11 @@
    "location": "Ubá, Minas Gerais, Brasil",
    "name": "Prêmio Design FEMUR 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "furniture",
     "design",
@@ -1792,7 +1802,10 @@
    "location": "Germany (online submission)",
    "name": "German Brand Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "branding",
     "brand management",
@@ -1852,7 +1865,10 @@
    "location": "online",
    "name": "Graphis AI Creative Competition 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "AI",
     "creative",
@@ -2366,7 +2382,10 @@
    "location": "Asahikawa, Japão",
    "name": "IFDA Asahikawa Furniture Design 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "furniture",
     "product",
@@ -2894,7 +2913,9 @@
    "location": "Singapore, Singapore",
    "name": "Motion Design Education Summit 2027 – Breakout",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "kinetic typography",
     "motion in ux/ui",
@@ -3013,7 +3034,9 @@
    "location": "Lisboa, Portugal",
    "name": "MONSTRA 2027 – Festival de Animação de Lisboa",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animação",
     "short film",
@@ -3576,7 +3599,10 @@
    "location": "online",
    "name": "Red Dot Award: Product Design 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "product",
     "design",
@@ -3876,7 +3902,11 @@
    "location": "Chicago, USA (online submission)",
    "name": "Tokyo Design Awards 2026 – Material Works Art Award",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "design",
     "art",
