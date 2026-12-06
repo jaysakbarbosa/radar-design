@@ -156,7 +156,9 @@
    "location": "online",
    "name": "Adobe XD Community Call for Speakers 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "ui",
     "ux",
@@ -1867,7 +1869,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "AI",
@@ -1890,7 +1893,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "artificial intelligence",
@@ -1912,7 +1916,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "graphic design",
@@ -3035,7 +3040,8 @@
    "name": "MONSTRA 2027 – Festival de Animação de Lisboa",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "animação",
@@ -4219,30 +4225,6 @@
     "ai"
    ],
    "url": "https://worldusabilitycongress.com/call-for-speakers"
-  },
-  "wudbrazil2027|event|": {
-   "acronym": "WUD Brazil 2027",
-   "category": "uiux",
-   "deadline": "2026-12-05",
-   "deadline_type": "registration",
-   "event_date": "2027-11-08",
-   "fee": "gratuito",
-   "id": 129,
-   "kind": "event",
-   "location": "Porto Alegre, Brasil",
-   "name": "World Usability Day Brazil 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "usability",
-    "ux",
-    "accessibility"
-   ],
-   "url": "https://worldusabilityday.org/brazil-2027"
   }
  },
  "ignored": [],
