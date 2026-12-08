@@ -166,53 +166,6 @@
    ],
    "url": "https://adobe.com/events/xd-speaker-call-2027"
   },
-  "aianydesignawards2026|competition|": {
-   "acronym": "AIANY Design Awards 2026",
-   "category": "grafico",
-   "deadline": "2026-12-07",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 108,
-   "kind": "competition",
-   "location": "New York, USA",
-   "name": "AIA New York Design Awards 2026",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "design",
-    "urban"
-   ],
-   "url": "https://www.aiany.org/architecture/competitions-grants/aiany-design-awards"
-  },
-  "aianydesignawards2027|competition|": {
-   "acronym": "AIANY Design Awards 2027",
-   "category": "grafico",
-   "deadline": "2026-12-07",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 110,
-   "kind": "competition",
-   "location": "New York, USA",
-   "name": "AIANY Design Awards 2027 (deadline announced for 2026)",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "design"
-   ],
-   "url": "https://www.instagram.com/reel/Dd7RX1RlCi0"
-  },
   "aiaroc2027|competition|": {
    "acronym": "AIA ROC 2027",
    "category": "grafico",
@@ -384,7 +337,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "animação",
@@ -638,30 +592,6 @@
     "environmental"
    ],
    "url": "https://beedier.com/pt/premios"
-  },
-  "bienalbrasileiradedesign2026|event|": {
-   "acronym": "Bienal Brasileira de Design 2026",
-   "category": "grafico",
-   "deadline": "2026-12-06",
-   "deadline_type": "registration",
-   "event_date": "2026-12-06",
-   "fee": "gratuito",
-   "id": 66,
-   "kind": "event",
-   "location": "Aracaju, Brasil",
-   "name": "14ª Bienal Brasileira de Design",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design gráfico",
-    "exposição",
-    "cultura"
-   ],
-   "url": "https://groups.google.com/g/faladesign/c/puasNeIl8Wc"
   },
   "brasilfashiondesignerssudeste2027|competition|": {
    "acronym": "Brasil Fashion Designers Sudeste 2027",
@@ -1131,30 +1061,6 @@
    ],
    "url": "https://trademarklawyermagazine.com/designeuropa-awards-2027-call-for-entries-now-open"
   },
-  "designfemur2027|competition|": {
-   "acronym": "Design Femur 2027",
-   "category": "moveis",
-   "deadline": "2026-12-07",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 163,
-   "kind": "competition",
-   "location": "Belo Horizonte, Brasil",
-   "name": "Prêmio Design Femur 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "moveleiro",
-    "design de produto",
-    "artesanal"
-   ],
-   "url": "https://emobile.com.br/site/design-e-decoracao/premio-design-femur-prorroga-prazo-de-inscricoes"
-  },
   "designshanghai2027|event|": {
    "acronym": "Design Shanghai 2027",
    "category": "produto",
@@ -1189,7 +1095,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "design sprint",
@@ -1473,7 +1380,8 @@
    "name": "SIGCHI EICS 2027",
    "parent_conference": "SIGCHI",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "engineering interactive systems",
@@ -1563,54 +1471,6 @@
     "innovation"
    ],
    "url": "https://www.floripadesigndays.com"
-  },
-  "femur2027|competition|": {
-   "acronym": "FEMUR 2027",
-   "category": "moveis",
-   "deadline": "2026-12-07",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 189,
-   "kind": "competition",
-   "location": "Belo Horizonte, Brasil",
-   "name": "Prêmio Design FEMUR 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "furniture",
-    "industrial",
-    "product"
-   ],
-   "url": "https://www.zonadamatanews.com.br/inscricoes-para-o-premio-design-femur-2027-e-para-a-mostra-raizes-sao-prorrogadas-ate-7-de-dezembro"
-  },
-  "femurdesign2027|competition|": {
-   "acronym": "FEMUR Design 2027",
-   "category": "moveis",
-   "deadline": "2026-12-07",
-   "deadline_type": "submission",
-   "event_date": "2027-01-25",
-   "fee": "valor aproximado",
-   "id": 206,
-   "kind": "competition",
-   "location": "Ubá, Minas Gerais, Brasil",
-   "name": "Prêmio Design FEMUR 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "furniture",
-    "design",
-    "competition"
-   ],
-   "url": "https://www.jornalonoticiario.com.br/noticia/7703/premio-design-femur-2027-e-mostra-raizes-tem-inscricoes-prorrogadas-ate-7-de-dezembro"
   },
   "festana2027final|competition|": {
    "acronym": "Fest Anča 2027 Final",
@@ -2694,7 +2554,8 @@
    "name": "Interaction Design Conference (IxDA) São Paulo 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "interaction",
@@ -2919,7 +2780,8 @@
    "name": "Motion Design Education Summit 2027 – Breakout",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "kinetic typography",
@@ -3895,30 +3757,6 @@
     "graphic design"
    ],
    "url": "https://campaignbriefasia.com/2026/10/26/global-tdc73-competition-kicks-off-with-new-call-for-entries-campaign-via-grafis-nusantara-early-bird-deadline-friday-22-january-2026"
-  },
-  "tokyoda2026|competition|": {
-   "acronym": "Tokyo DA 2026",
-   "category": "produto",
-   "deadline": "2026-12-06",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 219,
-   "kind": "competition",
-   "location": "Chicago, USA (online submission)",
-   "name": "Tokyo Design Awards 2026 – Material Works Art Award",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design",
-    "art",
-    "material"
-   ],
-   "url": "https://www.artjobs.com/open-calls/call-entries/united-states-international/83995/2027-tokyo-design-awards"
   },
   "tokyodesignawards2027|competition|": {
    "acronym": "Tokyo Design Awards 2027",
