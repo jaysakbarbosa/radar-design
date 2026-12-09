@@ -484,7 +484,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "furniture",
@@ -790,7 +791,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "advertising",
@@ -1666,7 +1668,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "branding",
@@ -1714,77 +1717,6 @@
     "ux"
    ],
    "url": "https://design.google.com/sprint-residency/latin-america-2027"
-  },
-  "graphisai2027|competition|": {
-   "acronym": "Graphis AI 2027",
-   "category": "grafico",
-   "deadline": "2026-12-08",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 216,
-   "kind": "competition",
-   "location": "online",
-   "name": "Graphis AI Creative Competition 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "AI",
-    "creative",
-    "digital"
-   ],
-   "url": "https://graphis.com/competitions/call-for-entries"
-  },
-  "graphisaicreative2026|competition|": {
-   "acronym": "Graphis AI Creative 2026",
-   "category": "grafico",
-   "deadline": "2026-12-08",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 25,
-   "kind": "competition",
-   "location": "Online",
-   "name": "AI Creative – Graphis Awards",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "artificial intelligence",
-    "creative"
-   ],
-   "url": "https://graphis.com/competitions/call-for-entries"
-  },
-  "graphisaicreative2027|competition|": {
-   "acronym": "Graphis AI Creative 2027",
-   "category": "grafico",
-   "deadline": "2026-12-08",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 64,
-   "kind": "competition",
-   "location": "online",
-   "name": "Graphis AI Creative Competition 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "graphic design",
-    "AI",
-    "creative"
-   ],
-   "url": "https://graphis.com"
   },
   "graphisdesign2028|competition|": {
    "acronym": "Graphis Design 2028",
@@ -1920,7 +1852,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "web",
@@ -1943,7 +1876,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "web",
@@ -2249,7 +2183,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "furniture",
@@ -2272,7 +2207,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "furniture",
@@ -3406,7 +3342,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "industrial",
@@ -3469,7 +3406,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "product",
@@ -3730,7 +3668,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "product design",
