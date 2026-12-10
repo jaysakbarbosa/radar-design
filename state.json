@@ -323,30 +323,6 @@
    ],
    "url": "https://revistadecinema.com.br/2026/11/aion-digital-art-prize-2026-2027-recebe-inscricoes-de-animacao-e-curta-metragem"
   },
-  "animationdingle2027|event|": {
-   "acronym": "Animation Dingle 2027",
-   "category": "motion",
-   "deadline": "2026-12-09",
-   "deadline_type": "submission",
-   "event_date": "2027-03-18",
-   "fee": "valor aproximado",
-   "id": 154,
-   "kind": "event",
-   "location": "Dingle, Irlanda",
-   "name": "Animation Dingle Film Festival 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "animação",
-    "curtas",
-    "motion graphics"
-   ],
-   "url": "https://www.animation-festivals.com/festivals-by-month"
-  },
   "animest2027|competition|": {
    "acronym": "Animest 2027",
    "category": "motion",
@@ -565,7 +541,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "industrial",
@@ -1568,7 +1545,9 @@
    "location": "France (global)",
    "name": "French Design Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product design",
     "industrial design"
