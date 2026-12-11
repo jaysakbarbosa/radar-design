@@ -114,7 +114,8 @@
    "name": "ADF Design Award 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "branding",
@@ -1060,30 +1061,6 @@
    ],
    "url": "https://www.dressall.com.br/calendario-de-eventos-de-arquitetura-e-iluminacao-2027.htm"
   },
-  "designsprint2027|workshop|": {
-   "acronym": "Design Sprint 2027",
-   "category": "produto",
-   "deadline": "2026-12-10",
-   "deadline_type": "registration",
-   "event_date": "2027-01-22",
-   "fee": "valor aproximado",
-   "id": 128,
-   "kind": "workshop",
-   "location": "Curitiba, Brasil",
-   "name": "Design Sprint Workshop – Digital Product Design",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design sprint",
-    "product",
-    "ux"
-   ],
-   "url": "https://designsprintworkshop.com/brazil-2027"
-  },
   "designsystemsconference2027|event|": {
    "acronym": "Design Systems Conference 2027",
    "category": "uiux",
@@ -1878,7 +1855,8 @@
    "name": "International Architecture & Design Awards 2026 – Advance Current",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -1899,7 +1877,8 @@
    "name": "International Architecture & Design Awards 2026 – Advance Current",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -1940,7 +1919,8 @@
    "name": "International Architecture & Design Awards – Advance Current",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -2268,7 +2248,9 @@
    "location": "Taipei, Taiwan",
    "name": "iF Taipei Cycle d&i Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "brand",
     "communication",
@@ -2818,7 +2800,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "animação",
