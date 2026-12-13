@@ -223,7 +223,8 @@
    "name": "Adobe XD Community Call for Speakers 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "ui",
@@ -669,30 +670,6 @@
     "digital design"
    ],
    "url": "https://www.awardwatch.net"
-  },
-  "bda2026|competition|": {
-   "acronym": "BDA 2026",
-   "category": "produto",
-   "deadline": "2026-12-12",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 48,
-   "kind": "competition",
-   "location": "online",
-   "name": "Better Design Award 2026",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "industrial",
-    "innovation",
-    "product"
-   ],
-   "url": "https://wdo.org/better-design-award-2026-launches-global-call-for-entries"
   },
   "beedier2027|competition|": {
    "acronym": "Beedier 2027",
@@ -1699,7 +1676,8 @@
    "parent_conference": "SIGCHI",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "engineering interactive systems",
@@ -2020,7 +1998,11 @@
    "location": "online",
    "name": "Global Innovation Award (GIA) Student Design Competition 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "product",
     "industrial",
@@ -2835,7 +2817,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "interaction",
@@ -3200,7 +3183,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "kinetic typography",
@@ -3222,7 +3206,11 @@
    "location": "online",
    "name": "MODE Summit 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "motion design",
     "research",
@@ -3242,7 +3230,11 @@
    "location": "online",
    "name": "MODE Summit 2027 – Speaker Proposals",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "keynote",
     "panel",
@@ -4402,7 +4394,10 @@
    "location": "Indonesia (national)",
    "name": "Techcomfest UI/UX Design Competition 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "ui",
     "ux",
