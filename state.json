@@ -3321,30 +3321,6 @@
    ],
    "url": "https://www.opencallartist.com/o/09be8950-b8a1-440e-b125-94b4b1aabfe0/2027-monoline-design-awards-calls-submissions"
   },
-  "monstra2027|competition|": {
-   "acronym": "MONSTRA 2027",
-   "category": "motion",
-   "deadline": "2026-12-13",
-   "deadline_type": "submission",
-   "event_date": "2027-03-11",
-   "fee": "valor aproximado",
-   "id": 213,
-   "kind": "competition",
-   "location": "Lisboa, Portugal",
-   "name": "MONSTRA 2027 – Festival de Animação de Lisboa",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "animação",
-    "short film",
-    "feature"
-   ],
-   "url": "https://www.monstrafestival.com/pt/inscricoes"
-  },
   "monstra2027|event|": {
    "acronym": "MONSTRA 2027",
    "category": "motion",
