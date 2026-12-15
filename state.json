@@ -2386,7 +2386,9 @@
    "location": "Malaga, Spain",
    "name": "International Conference on Product Development and Design Engineering Innovations",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product development",
     "design engineering"
@@ -4372,7 +4374,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "ui",
