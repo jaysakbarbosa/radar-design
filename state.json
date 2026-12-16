@@ -180,7 +180,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "branding",
@@ -625,7 +626,9 @@
    "location": "online (submission), South Korea",
    "name": "Asia Design Prize 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "industrial",
@@ -1662,30 +1665,6 @@
    ],
    "url": "https://www.europeanhealthcaredesign.eu/images/uploads/docs/EHD2027_Awards_Call_for_Entries.pdf"
   },
-  "eics2027|event|sigchi": {
-   "acronym": "EICS 2027",
-   "category": "uiux",
-   "deadline": "2026-12-15",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 79,
-   "kind": "event",
-   "location": "online",
-   "name": "SIGCHI EICS 2027",
-   "parent_conference": "SIGCHI",
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "engineering interactive systems",
-    "usabilidade",
-    "UX"
-   ],
-   "url": "https://sigchi.org/conferences/upcoming"
-  },
   "espmuxui2027|workshop|": {
    "acronym": "ESPM UX/UI 2027",
    "category": "uiux",
@@ -1986,30 +1965,6 @@
    ],
    "url": "https://www.nfeiras.com/moveis-design"
   },
-  "giastudentcompetition2027|competition|": {
-   "acronym": "GIA Student Competition 2027",
-   "category": "produto",
-   "deadline": "2026-12-15",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": null,
-   "id": 254,
-   "kind": "competition",
-   "location": "online",
-   "name": "Global Innovation Award (GIA) Student Design Competition 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "product",
-    "industrial",
-    "student"
-   ],
-   "url": "https://www.awardwatch.net/competitions/gia-student-design-competition-2027"
-  },
   "gooddesignaward2027|competition|": {
    "acronym": "Good Design Award 2027",
    "category": "produto",
@@ -2225,7 +2180,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "architecture",
@@ -2247,7 +2203,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "architecture",
@@ -2289,7 +2246,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "architecture",
@@ -2805,31 +2763,6 @@
    ],
    "url": "https://intdesignaward.com/int-interior-design-awards-2027-call-for-entries-now-open"
   },
-  "ixdasopaulo2027|event|": {
-   "acronym": "IxDA São Paulo 2027",
-   "category": "uiux",
-   "deadline": "2026-12-15",
-   "deadline_type": "registration",
-   "event_date": "2027-03-20",
-   "fee": "valor aproximado",
-   "id": 124,
-   "kind": "event",
-   "location": "São Paulo, Brasil",
-   "name": "Interaction Design Conference (IxDA) São Paulo 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "interaction",
-    "ux",
-    "ui",
-    "product"
-   ],
-   "url": "https://ixda.org/events/2027-sao-paulo"
-  },
   "jkaya2027|competition|": {
    "acronym": "JK AYA 2027",
    "category": "produto",
@@ -3170,79 +3103,6 @@
     "practice"
    ],
    "url": "https://easychair.org/cfp/MODE2027"
-  },
-  "mode2027|call|": {
-   "acronym": "MODE 2027",
-   "category": "motion",
-   "deadline": "2026-12-15",
-   "deadline_type": "submission",
-   "event_date": "2027-06-10",
-   "fee": "gratuito",
-   "id": 208,
-   "kind": "call",
-   "location": "Singapore, Singapore",
-   "name": "Motion Design Education Summit 2027 – Breakout",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "kinetic typography",
-    "motion in ux/ui",
-    "spatial and immersive",
-    "motion design pedagogy"
-   ],
-   "url": "https://easychair.org/cfp/MODE2027"
-  },
-  "mode2027|event|": {
-   "acronym": "MODE 2027",
-   "category": "motion",
-   "deadline": "2026-12-15",
-   "deadline_type": "speaker",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 267,
-   "kind": "event",
-   "location": "online",
-   "name": "MODE Summit 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "motion design",
-    "research",
-    "education"
-   ],
-   "url": "https://www.instagram.com/p/Df2ktIlgfXT"
-  },
-  "modesummit2027|call|": {
-   "acronym": "MODE Summit 2027",
-   "category": "motion",
-   "deadline": "2026-12-15",
-   "deadline_type": "speaker",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 145,
-   "kind": "call",
-   "location": "online",
-   "name": "MODE Summit 2027 – Speaker Proposals",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "keynote",
-    "panel",
-    "presentation"
-   ],
-   "url": "https://www.instagram.com/p/Df2ktIlgfXT"
   },
   "moeedition92027|competition|": {
    "acronym": "MoE Edition 9 2027",
@@ -4777,7 +4637,9 @@
    "location": "Argentina",
    "name": "Viva el Cine! – Festival de Cine de Animación",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "curtas",
     "longas"
