@@ -308,7 +308,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "architecture",
@@ -910,7 +911,9 @@
    "location": "Recife, Pernambuco, Brasil",
    "name": "CINE/PE 2027 – Festival do Audiovisual",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "audiovisual",
     "curtas",
@@ -1137,7 +1140,9 @@
    "location": "Praga, República Tcheca",
    "name": "Animation Film Festival – Czech Republic",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "curtas",
     "longas"
@@ -1997,7 +2002,9 @@
    "location": "online",
    "name": "Google Design Sprint Residency – Latin America 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "design sprint",
     "product",
@@ -3135,7 +3142,9 @@
    "location": "Portugal",
    "name": "Moinho Cine Fest 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animação",
     "curtas",
@@ -3155,7 +3164,9 @@
    "location": "Los Angeles, CA, USA",
    "name": "Monoline Design Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "design",
     "visual communication",
@@ -3175,7 +3186,9 @@
    "location": "Milan, Itália (exposição durante Milan Design Week)",
    "name": "Monoline Design Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product design",
     "furniture",
@@ -3994,7 +4007,9 @@
    "location": "online",
    "name": "Superior Design Award 2026",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "industrial",
