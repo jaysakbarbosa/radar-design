@@ -224,30 +224,6 @@
    ],
    "url": "https://adesignaward.com/design-award-call-for-entries.php?C=113"
   },
-  "adfdesignaward2027|competition|": {
-   "acronym": "ADF Design Award 2027",
-   "category": "grafico",
-   "deadline": "2026-12-18",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": null,
-   "id": 4,
-   "kind": "competition",
-   "location": "Tokyo, Japan",
-   "name": "ADF Design Award 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "branding",
-    "identity",
-    "graphic"
-   ],
-   "url": "https://www.adfwebmagazine.jp/en/design/call-for-entries-adf-design-award-2027"
-  },
   "adobemax2027|event|": {
    "acronym": "Adobe MAX 2027",
    "category": "uiux",
@@ -1736,7 +1712,9 @@
    "location": "online",
    "name": "Design Week Brazil 2027 – Call for Speakers",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "design",
     "innovation",
@@ -2154,7 +2132,9 @@
    "location": "Belo Horizonte, Brasil",
    "name": "Programa de Exposições 2027 - Galeria da FAV/UFG",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "exposição",
     "design gráfico",
@@ -2237,7 +2217,9 @@
    "location": "Guadalupe, México",
    "name": "FEMI 2027 – 31º Festival Regional e Internacional de Cinema",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "curtas",
     "longas",
@@ -2758,7 +2740,9 @@
    "location": "Saigon Exhibition & Convention Center, Ho Chi Minh City, Vietnam",
    "name": "HawaExpo 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "home decor",
     "interior design"
@@ -2784,52 +2768,6 @@
    ],
    "url": "https://opportuning.art/opportunity/95729389-de05-4801-9bc9-abffa5f70b3d"
   },
-  "iada2026ac|competition|": {
-   "acronym": "IADA 2026 AC",
-   "category": "grafico",
-   "deadline": "2026-12-18",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 50,
-   "kind": "competition",
-   "location": "online",
-   "name": "International Architecture & Design Awards 2026 – Advance Current",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "design"
-   ],
-   "url": "https://ad-c.org"
-  },
-  "iada2026advance|competition|": {
-   "acronym": "IADA 2026 Advance",
-   "category": "grafico",
-   "deadline": "2026-12-18",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 156,
-   "kind": "competition",
-   "location": "online",
-   "name": "International Architecture & Design Awards 2026 – Advance Current",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "design"
-   ],
-   "url": "https://ad-c.org"
-  },
   "iada2027|competition|": {
    "acronym": "IADA 2027",
    "category": "produto",
@@ -2849,29 +2787,6 @@
     "product"
    ],
    "url": "https://espacodearquitetura.com/concursos/international-architecture-design-awards-2027-call-for-entries"
-  },
-  "iadaadvance2026|competition|": {
-   "acronym": "IADA Advance 2026",
-   "category": "produto",
-   "deadline": "2026-12-18",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "$170",
-   "id": 109,
-   "kind": "competition",
-   "location": "Online",
-   "name": "International Architecture & Design Awards – Advance Current",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "design"
-   ],
-   "url": "https://ad-c.org"
   },
   "ica2027|competition|": {
    "acronym": "ICA 2027",
@@ -3527,7 +3442,9 @@
    "location": "Las Vegas Convention Center, Las Vegas, EUA",
    "name": "KBIS 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "home design",
     "office design",
@@ -3730,7 +3647,11 @@
    "location": "online",
    "name": "LIV Hospitality Design Awards 2026",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "hospitality",
     "interior design",
@@ -4293,7 +4214,9 @@
    "location": "Enercare Centre, Toronto, Canadá",
    "name": "National Home Show 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "home design",
     "garden",
@@ -4733,7 +4656,9 @@
    "location": "Helsínquia, Finlândia",
    "name": "PowerUp! Meetup Finland – Call for Speakers",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "ux",
@@ -4933,7 +4858,9 @@
    "location": "online",
    "name": "Residential Design Architecture Awards 2027 – Regular Registration",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "architecture",
     "residential design",
@@ -5056,7 +4983,9 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "Revest Rio Home Design Island",
    "parent_conference": "Revest Rio 2027",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "furniture",
     "authorial design",
@@ -5354,7 +5283,10 @@
    "location": "Taipei, Taiwan",
    "name": "TAIPEI CYCLE d&i Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "cycling",
     "product",
@@ -5374,7 +5306,10 @@
    "location": "Taipei, Taiwan",
    "name": "TAIPEI CYCLE d&i Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "cycling",
     "product design",
@@ -5895,7 +5830,9 @@
    "location": "Málaga, Espanha",
    "name": "Women in Tech Málaga Conference 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "ux",
