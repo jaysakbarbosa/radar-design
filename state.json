@@ -367,29 +367,6 @@
    ],
    "url": "https://competition.adesignaward.com/design-award-call-entries.php?C=12"
   },
-  "aiaroc2027|competition|": {
-   "acronym": "AIA ROC 2027",
-   "category": "grafico",
-   "deadline": "2026-12-19",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 220,
-   "kind": "competition",
-   "location": "online",
-   "name": "Design Awards 2027 (AIA ROC)",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "design"
-   ],
-   "url": "https://www.aiaroc.org/events-1/2027-design-awards-register-your-project-call-for-entries"
-  },
   "aiarochester2027|competition|": {
    "acronym": "AIA Rochester 2027",
    "category": "produto",
