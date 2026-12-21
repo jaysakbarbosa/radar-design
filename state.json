@@ -245,30 +245,6 @@
    ],
    "url": "https://eventmarketingsoftware.com/events/adobe-max-2027"
   },
-  "adobexdcall2027|call|": {
-   "acronym": "Adobe XD Call 2027",
-   "category": "uiux",
-   "deadline": "2026-12-20",
-   "deadline_type": "speaker",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 127,
-   "kind": "call",
-   "location": "online",
-   "name": "Adobe XD Community Call for Speakers 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "ui",
-    "ux",
-    "prototype"
-   ],
-   "url": "https://adobe.com/events/xd-speaker-call-2027"
-  },
   "aeventawards2027|competition|": {
    "acronym": "A' Event Awards 2027",
    "category": "grafico",
@@ -3608,30 +3584,6 @@
    "topics": [
     "hospitality",
     "interior",
-    "graphic"
-   ],
-   "url": "https://www.onedigital.co.in/how-to-apply-liv-hospitality-design-awards"
-  },
-  "livhospitalitydesignawards2026|competition|": {
-   "acronym": "LIV Hospitality Design Awards 2026",
-   "category": "grafico",
-   "deadline": "2026-12-20",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 342,
-   "kind": "competition",
-   "location": "online",
-   "name": "LIV Hospitality Design Awards 2026",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "hospitality",
-    "interior design",
     "graphic"
    ],
    "url": "https://www.onedigital.co.in/how-to-apply-liv-hospitality-design-awards"
