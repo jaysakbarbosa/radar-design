@@ -655,7 +655,8 @@
    "name": "Asia Design Prize 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "product",
@@ -3133,7 +3134,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "brand",
@@ -4306,7 +4308,9 @@
    "location": "Online",
    "name": "NYX Design Awards 2027 – Regular Registration",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "graphic",
     "product",
@@ -4789,7 +4793,8 @@
    "name": "Residential Design Architecture Awards 2027 – Regular Registration",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -5215,7 +5220,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "cycling",
@@ -5238,7 +5244,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "cycling",
@@ -5279,7 +5286,9 @@
    "location": "Bogor, Indonesia",
    "name": "Tech League UI/UX Design 2026/2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "ui",
     "ux",
@@ -5740,7 +5749,8 @@
    "name": "Viva el Cine! – Festival de Cine de Animación",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "curtas",
@@ -5761,7 +5771,8 @@
    "name": "Women in Tech Málaga Conference 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "product",
