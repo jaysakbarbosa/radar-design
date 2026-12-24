@@ -1020,7 +1020,8 @@
    "name": "CINE/PE 2027 – Festival do Audiovisual",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "audiovisual",
@@ -1326,7 +1327,8 @@
    "name": "Animation Film Festival – Czech Republic",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "curtas",
@@ -1667,7 +1669,8 @@
    "name": "Design Week Brazil 2027 – Call for Speakers",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "design",
@@ -2087,7 +2090,8 @@
    "name": "Programa de Exposições 2027 - Galeria da FAV/UFG",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "exposição",
@@ -2172,7 +2176,8 @@
    "name": "FEMI 2027 – 31º Festival Regional e Internacional de Cinema",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "curtas",
@@ -2475,7 +2480,8 @@
    "name": "Google Design Sprint Residency – Latin America 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "design sprint",
@@ -3943,7 +3949,8 @@
    "name": "Moinho Cine Fest 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "animação",
@@ -3965,7 +3972,8 @@
    "name": "Monoline Design Awards 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "design",
@@ -3987,7 +3995,8 @@
    "name": "Monoline Design Awards 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "product design",
@@ -4512,7 +4521,9 @@
    "location": "Pinhais, Brasil",
    "name": "Prefeitura de Pinhais – Designer Gráfico",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "design gráfico",
     "identidade visual",
@@ -4532,7 +4543,9 @@
    "location": "Pinhais, Brasil",
    "name": "Concurso de Designer Gráfico – Prefeitura de Pinhais",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "designer gráfico",
     "concursos públicos"
@@ -4591,7 +4604,8 @@
    "name": "PowerUp! Meetup Finland – Call for Speakers",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "product",
@@ -4980,7 +4994,8 @@
    "name": "Superior Design Award 2026",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "product",
