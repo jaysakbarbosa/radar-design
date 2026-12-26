@@ -821,7 +821,10 @@
    "location": "Berkeley, USA",
    "name": "Artist Studios in Downtown Berkeley – 0% Commission Rental",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "studio",
     "rental"
@@ -1609,7 +1612,9 @@
    "location": "Online, worldwide",
    "name": "DALI Alliance – Interior/Furniture Design Deadline",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "interior",
     "furniture",
@@ -2764,7 +2769,10 @@
    "location": "online",
    "name": "French Design Awards – Season 2",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "graphic",
     "product",
@@ -3502,7 +3510,10 @@
    "location": "Online, worldwide",
    "name": "IDEA 2027 – Call for Entries Opening",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "industrial design",
     "product design"
@@ -3662,7 +3673,11 @@
    "location": "online",
    "name": "iF Design Award 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7,
+    2
+   ],
    "topics": [
     "branding",
     "design gráfico",
@@ -3730,30 +3745,6 @@
     "graphic design"
    ],
    "url": "https://assets.ctfassets.net/9el74s703hin/2Bvk6V5vFm0H81RJ6R3J4S/ed14d5c4afdd5bd241fade3b8450db6e/PI_iF_DESIGN_STUDENT_AWARD_2027__Kickoff_EN.pdf"
-  },
-  "iftcdi2027|competition|": {
-   "acronym": "iF TCDI 2027",
-   "category": "produto",
-   "deadline": "2026-12-25",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 217,
-   "kind": "competition",
-   "location": "Taipei, Taiwan",
-   "name": "iF Taipei Cycle d&i Awards 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "brand",
-    "communication",
-    "future innovation"
-   ],
-   "url": "https://ifdesign.com/en/if-magazine/newsroom/taipei-cycle-d-and-i-awards-2027-final-call-for-entries"
   },
   "ihc2027|event|": {
    "acronym": "IHC 2027",
@@ -6118,7 +6109,10 @@
    "location": "online",
    "name": "Sky Design Awards 2026 – Regular Entry",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "architecture",
     "design"
@@ -6260,54 +6254,6 @@
     "materials"
    ],
    "url": "https://interiordesignermagazine.co.uk/2026/10/14/surface-design-awards-2027-open-for-entries-celebrating-15-years-of-surface-innovation"
-  },
-  "taipeicycledi2027|competition|": {
-   "acronym": "TAIPEI CYCLE d&i 2027",
-   "category": "moveis",
-   "deadline": "2026-12-25",
-   "deadline_type": "submission",
-   "event_date": "2027-03-24",
-   "fee": "valor aproximado",
-   "id": 311,
-   "kind": "competition",
-   "location": "Taipei, Taiwan",
-   "name": "TAIPEI CYCLE d&i Awards 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "cycling",
-    "product",
-    "industrial"
-   ],
-   "url": "https://info.cn@ifdesign.com/en/if-magazine/newsroom/taipei-cycle-d-and-i-awards-2027-final-call-for-entries"
-  },
-  "taipeicyclediawards2027|competition|": {
-   "acronym": "TAIPEI CYCLE d&i Awards 2027",
-   "category": "produto",
-   "deadline": "2026-12-25",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 343,
-   "kind": "competition",
-   "location": "Taipei, Taiwan",
-   "name": "TAIPEI CYCLE d&i Awards 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "cycling",
-    "product design",
-    "smart solutions"
-   ],
-   "url": "https://nara.zhao@ifdesign.com/en/if-magazine/newsroom/taipei-cycle-d-and-i-awards-2027-final-call-for-entries"
   },
   "tdc732027|competition|": {
    "acronym": "TDC73 2027",
@@ -6786,7 +6732,10 @@
    "location": "online",
    "name": "UXPA International Conference 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "ux",
     "research"
