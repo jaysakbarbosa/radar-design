@@ -720,7 +720,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "product",
@@ -1394,7 +1395,9 @@
    "location": "Brasil (online)",
    "name": "Concurso CONFEF Designer Gráfico 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "graphic design",
     "public sector",
@@ -1414,7 +1417,9 @@
    "location": "online",
    "name": "Concurso de Designer Gráfico – CONFEF",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "designer gráfico",
     "concursos públicos"
@@ -4493,7 +4498,9 @@
    "location": "online",
    "name": "Motion Design - Miami Ad School",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "motion graphics",
     "After Effects"
@@ -5184,7 +5191,9 @@
    "location": "online",
    "name": "Animation Submissions – Picto Conference 2027",
    "parent_conference": "Pictoplasma Conference 2027",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "character animation",
     "experimental"
@@ -5203,7 +5212,9 @@
    "location": "Berlin, Germany",
    "name": "Pictoplasma Conference – Animation Submissions 2027",
    "parent_conference": "Pictoplasma Conference",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "character animation",
     "short film",
@@ -5223,7 +5234,9 @@
    "location": "Berlim, Alemanha",
    "name": "Pictoplasma Animation Festival 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "curtas",
     "music videos",
@@ -5263,7 +5276,9 @@
    "location": "online (submissions worldwide)",
    "name": "Pictoplasma Animation Festival 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animation",
     "character-driven",
@@ -5689,7 +5704,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "architecture",
@@ -6821,7 +6837,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "curtas",
@@ -6843,7 +6860,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "product",
