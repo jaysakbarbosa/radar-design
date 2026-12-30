@@ -2270,7 +2270,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "animação 2D",
@@ -3188,7 +3189,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "home decor",
@@ -3451,29 +3453,6 @@
    ],
    "url": "https://internationalconferencealerts.com/event-icpde-istanbul-tr-202706-102087628"
   },
-  "icpdemalaga2027|event|": {
-   "acronym": "ICPDE Malaga 2027",
-   "category": "produto",
-   "deadline": "2026-12-29",
-   "deadline_type": "submission",
-   "event_date": "2027-01-18",
-   "fee": null,
-   "id": 181,
-   "kind": "event",
-   "location": "Malaga, Spain",
-   "name": "International Conference on Product Development and Design Engineering Innovations",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "product development",
-    "design engineering"
-   ],
-   "url": "https://internationalconferencealerts.com/event-icpde-malaga-es-202701-101690814"
-  },
   "icuxde2027|event|": {
    "acronym": "ICUXDE 2027",
    "category": "uiux",
@@ -3528,7 +3507,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "industrial design",
@@ -4013,7 +3993,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "home design",
@@ -4920,7 +4901,8 @@
    "parent_conference": null,
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "home design",
@@ -5100,7 +5082,8 @@
    "name": "NYX Design Awards 2027 – Regular Entry",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "design",
@@ -5883,7 +5866,8 @@
    "parent_conference": "Revest Rio 2027",
    "reminded": [
     14,
-    7
+    7,
+    2
    ],
    "topics": [
     "furniture",
@@ -6304,7 +6288,8 @@
    "name": "Tech League UI/UX Design 2026/2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "ui",
