@@ -706,30 +706,6 @@
    ],
    "url": "https://www.appliedartsmag.com/design_awards"
   },
-  "asiadesignprize2027|competition|": {
-   "acronym": "Asia Design Prize 2027",
-   "category": "produto",
-   "deadline": "2026-12-30",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 183,
-   "kind": "competition",
-   "location": "Seoul, Coreia do Sul",
-   "name": "Asia Design Prize 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "product",
-    "industrial",
-    "design"
-   ],
-   "url": "https://www.awardwatch.net/competitions/asia-design-prize-2027"
-  },
   "asidsddesignexcellence2027|competition|": {
    "acronym": "ASID SD Design Excellence 2027",
    "category": "produto",
@@ -4324,7 +4300,9 @@
    "location": "Paris, França",
    "name": "Maison&Objet Premier 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "interior design",
     "home décor",
@@ -4365,7 +4343,9 @@
    "location": "Paris, França",
    "name": "Maison&Objet Premier",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "interior",
     "design",
@@ -4427,7 +4407,9 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "Rio2C Mercado Audiovisual 2027",
    "parent_conference": "Rio2C 2027",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "audiovisual",
     "produção",
@@ -4447,7 +4429,9 @@
    "location": "Cidade das Artes, Rio de Janeiro, Brasil",
    "name": "Mercado da Música Rio2C 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "música",
     "indústria criativa",
@@ -5293,7 +5277,8 @@
    "name": "Prefeitura de Pinhais – Designer Gráfico",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "design gráfico",
@@ -5315,7 +5300,8 @@
    "name": "Concurso de Designer Gráfico – Prefeitura de Pinhais",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "designer gráfico",
@@ -5335,7 +5321,9 @@
    "location": "Cidade das Artes, Rio de Janeiro, Brasil",
    "name": "Pitching Editorial Rio2C 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "editorial",
     "literatura",
@@ -5355,7 +5343,9 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "Rio2C Pitching Editorial 2027",
    "parent_conference": "Rio2C 2027",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "editorial",
     "literatura",
@@ -5375,7 +5365,9 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "Rio2C Pitching Show (Mercado da Música) 2027",
    "parent_conference": "Rio2C 2027",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "música",
     "artistas",
@@ -5395,7 +5387,9 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "Rio2C Pitching Talent 2027",
    "parent_conference": "Rio2C 2027",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "audiovisual",
     "conteúdo independente",
@@ -5458,7 +5452,9 @@
    "location": "online",
    "name": "Prêmio Design Liceu 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "criatividade",
     "inovação",
@@ -5685,30 +5681,6 @@
    ],
    "url": "https://www.awardwatch.net/competitions/red-dot-award-design-concept-2027"
   },
-  "residentialdesignarchitectureawards2027|competition|": {
-   "acronym": "Residential Design Architecture Awards 2027",
-   "category": "moveis",
-   "deadline": "2026-12-30",
-   "deadline_type": "registration",
-   "event_date": null,
-   "fee": "valor aproximado",
-   "id": 344,
-   "kind": "competition",
-   "location": "online",
-   "name": "Residential Design Architecture Awards 2027 – Regular Registration",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "residential design",
-    "interior"
-   ],
-   "url": "https://residentialdesignmagazine.com/residential-design-architecture-awards-2027-call-for-entries"
-  },
   "resna2027|competition|": {
    "acronym": "RESNA 2027",
    "category": "produto",
@@ -5781,7 +5753,9 @@
    "location": "United Kingdom / International",
    "name": "RIBA Awards 2027 – Early‑Bird Registration",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "architecture",
     "design"
@@ -5843,7 +5817,9 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "Mercados do Rio2C 2027",
    "parent_conference": "Rio2C 2027",
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "audiovisual",
     "editorial",
@@ -6822,54 +6798,6 @@
     "research"
    ],
    "url": "https://anpur.org.br/category/chamadas"
-  },
-  "vivaelcine2027|event|": {
-   "acronym": "Viva el Cine 2027",
-   "category": "motion",
-   "deadline": "2026-12-30",
-   "deadline_type": "submission",
-   "event_date": "2027-05-12",
-   "fee": "gratuito",
-   "id": 276,
-   "kind": "event",
-   "location": "Argentina",
-   "name": "Viva el Cine! – Festival de Cine de Animación",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "curtas",
-    "longas"
-   ],
-   "url": "https://www.animation-festivals.com/animation-film-festivals-2027"
-  },
-  "womenintechmlaga2027|call|": {
-   "acronym": "Women in Tech Málaga 2027",
-   "category": "uiux",
-   "deadline": "2026-12-30",
-   "deadline_type": "speaker",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 300,
-   "kind": "call",
-   "location": "Málaga, Spain",
-   "name": "Women in Tech Málaga Conference 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "product",
-    "ux",
-    "innovation",
-    "tech"
-   ],
-   "url": "https://spokeat.com/app/events"
   },
   "worldacademymotiondesign2027|workshop|": {
    "acronym": "World Academy Motion Design 2027",
