@@ -53,7 +53,8 @@
    "name": "Prêmio ABC 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "cinema",
@@ -165,34 +166,12 @@
   },
   "adesignaward2027|competition|": {
    "acronym": "A' Design Award 2027",
-   "category": "produto",
-   "deadline": "2027-03-07",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 28,
-   "kind": "competition",
-   "location": "Milano, Italy",
-   "name": "A' Design Award & Competition 2026‑2027",
-   "parent_conference": null,
-   "reminded": [],
-   "topics": [
-    "arquitetura",
-    "interiores",
-    "produto",
-    "design gráfico",
-    "design de experiência"
-   ],
-   "url": "https://www.onedigital.co.in/how-to-apply-a-design-award"
-  },
-  "adesignawards2027|competition|": {
-   "acronym": "A' Design Awards 2027",
    "category": "grafico",
    "deadline": "2027-02-28",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
-   "id": 225,
+   "fee": null,
+   "id": 28,
    "kind": "competition",
    "location": "online",
    "name": "A' Graphics, Illustration and Visual Communication Design Awards",
@@ -201,9 +180,32 @@
    "topics": [
     "graphic design",
     "illustration",
-    "visual communication"
+    "visual communication",
+    "branding",
+    "typography"
    ],
-   "url": "https://competition.adesignaward.com/design-award-call-entries.php?C=12"
+   "url": "https://adesignaward.com/design-award-call-for-entries.php?C=12"
+  },
+  "adesignawards2027|competition|": {
+   "acronym": "A’ Design Awards 2027",
+   "category": "grafico",
+   "deadline": "2027-02-28",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": null,
+   "id": 225,
+   "kind": "competition",
+   "location": "online",
+   "name": "A’ Design Awards & Competition 2026‑2027 – Late Deadline",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "graphic design",
+    "product design",
+    "interior design",
+    "motion graphics"
+   ],
+   "url": "https://archeyes.com/a-design-awards-competition-call-for-submissions-2026-2027"
   },
   "adesignforx2027|competition|": {
    "acronym": "A' Design for X 2027",
@@ -225,6 +227,26 @@
    ],
    "url": "https://adesignaward.com/design-award-call-for-entries.php?C=113"
   },
+  "adglaus2027|competition|": {
+   "acronym": "ADG Laus 2027",
+   "category": "grafico",
+   "deadline": "2027-03-01",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": null,
+   "id": 415,
+   "kind": "competition",
+   "location": "Barcelona, Espanha",
+   "name": "Premios ADG Laus 51ª edición",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "design gráfico",
+    "publicidade",
+    "audiovisual"
+   ],
+   "url": "https://asociaciondag.github.io/site/novas/convocatoria-51-edicion-premios-laus"
+  },
   "adobemax2027|event|": {
    "acronym": "Adobe MAX 2027",
    "category": "uiux",
@@ -242,9 +264,11 @@
     "creativity",
     "design",
     "software",
-    "marketing"
+    "marketing",
+    "video",
+    "photo"
    ],
-   "url": "https://www.max.adobe.com/international/"
+   "url": "https://max.adobe.com/"
   },
   "aeventawards2027|competition|": {
    "acronym": "A' Event Awards 2027",
@@ -324,6 +348,26 @@
    ],
    "url": "https://www.awardwatch.net/competitions/africa-international-design-awards-2027"
   },
+  "afurnituredesignaward2027|competition|": {
+   "acronym": "A' Furniture Design Award 2027",
+   "category": "moveis",
+   "deadline": "2027-02-28",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "valor aproximado",
+   "id": 427,
+   "kind": "competition",
+   "location": "online",
+   "name": "A' International Furniture Design Awards",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "furniture",
+    "product design",
+    "international"
+   ],
+   "url": "https://competition.adesignaward.com/design-award-call-for-entries.php?C=1"
+  },
   "afurnituredesignawards2027|competition|": {
    "acronym": "A' Furniture Design Awards 2027",
    "category": "moveis",
@@ -384,6 +428,26 @@
    ],
    "url": "https://competition.adesignaward.com/design-award-call-entries.php?C=12"
   },
+  "aiageorgiaawards2027|competition|": {
+   "acronym": "AIA Georgia Awards 2027",
+   "category": "produto",
+   "deadline": "2027-02-19",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": null,
+   "id": 449,
+   "kind": "competition",
+   "location": "Georgia, United States (online submission)",
+   "name": "AIA Georgia Design Awards 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "architecture",
+    "product design",
+    "interior design"
+   ],
+   "url": "https://aiaga.org/awards/design/submission"
+  },
   "aiarochester2027|competition|": {
    "acronym": "AIA Rochester 2027",
    "category": "produto",
@@ -397,7 +461,8 @@
    "name": "AIA Rochester 2027 Design Awards",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -418,7 +483,8 @@
    "name": "AIA Rochester 2027 Design Awards",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "architecture",
@@ -585,6 +651,26 @@
    ],
    "url": "https://www.instagram.com/reel/DZM0L3xNAa9"
   },
+  "animafestzagreb2027|competition|": {
+   "acronym": "Animafest Zagreb 2027",
+   "category": "motion",
+   "deadline": "2027-02-01",
+   "deadline_type": "submission",
+   "event_date": "2027-06-07",
+   "fee": "gratuito",
+   "id": 444,
+   "kind": "competition",
+   "location": "Zagreb, Croácia",
+   "name": "Animafest Zagreb 2027 – World Festival of Animated Film",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "curtas",
+    "longas",
+    "animação"
+   ],
+   "url": "https://www.audiovisualworld.com.br/eventos/animafest-zagreb-2027-inscri%C3%A7%C3%B5es-abertas-para-curtas-e-longas-de-anima%C3%A7%C3%A3o"
+  },
   "animest2027|competition|": {
    "acronym": "Animest 2027",
    "category": "motion",
@@ -621,6 +707,7 @@
     "animation",
     "short film",
     "feature film",
+    "tv film",
     "immersive"
    ],
    "url": "https://www.annecyfestival.com/en/news/registration-now-open"
@@ -695,14 +782,14 @@
    "fee": "null",
    "id": 116,
    "kind": "competition",
-   "location": "online",
+   "location": "Online",
    "name": "Applied Arts Design Awards 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "graphic",
-    "branding",
-    "illustration"
+    "advertising",
+    "branding"
    ],
    "url": "https://www.appliedartsmag.com/design_awards"
   },
@@ -719,7 +806,8 @@
    "name": "ASID California San Diego Chapter Design Excellence Awards 2027",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "interior design",
@@ -786,29 +874,6 @@
    ],
    "url": "https://beedier.com/pt/premios"
   },
-  "berkeleyartiststudios2026|grant|": {
-   "acronym": "Berkeley Artist Studios 2026",
-   "category": "grafico",
-   "deadline": "2026-12-31",
-   "deadline_type": "grant",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 397,
-   "kind": "grant",
-   "location": "Berkeley, USA",
-   "name": "Artist Studios in Downtown Berkeley – 0% Commission Rental",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "studio",
-    "rental"
-   ],
-   "url": "https://arts.ca.gov/opportunities?fwp_job_category_tags=artist-calls&fwp_job_disciplines=visual-arts"
-  },
   "berlindesignweek2027|event|": {
    "acronym": "Berlin Design Week 2027",
    "category": "produto",
@@ -828,6 +893,28 @@
     "product"
    ],
    "url": "https://berlin-design-network.org/news"
+  },
+  "bestindesign2027|competition|": {
+   "acronym": "Best in Design 2027",
+   "category": "grafico",
+   "deadline": "2027-01-31",
+   "deadline_type": "submission",
+   "event_date": "2027-05-01",
+   "fee": "gratuito",
+   "id": 412,
+   "kind": "competition",
+   "location": "Zlín, Czech Republic",
+   "name": "Best in Design 2027 – International Exhibition at Zlin Design Week",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "graphic design",
+    "illustration",
+    "communication design",
+    "branding",
+    "typography"
+   ],
+   "url": "https://www.instagram.com/p/DhkVDVOiBmZ"
   },
   "biceb2027|competition|": {
    "acronym": "BICeBé 2027",
@@ -868,6 +955,26 @@
     "exposição"
    ],
    "url": "http://tipografias.blogspot.com"
+  },
+  "bienaldesign2027|event|": {
+   "acronym": "Bienal Design 2027",
+   "category": "grafico",
+   "deadline": "2027-12-06",
+   "deadline_type": "registration",
+   "event_date": "2027-12-06",
+   "fee": null,
+   "id": 416,
+   "kind": "event",
+   "location": "Aracaju, Brasil",
+   "name": "14ª Bienal Brasileira de Design",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "design gráfico",
+    "exposição",
+    "cultura"
+   ],
+   "url": "https://groups.google.com/g/faladesign/c/puasNeIl8Wc"
   },
   "brasilfashiondesignerssudeste2027|competition|": {
    "acronym": "Brasil Fashion Designers Sudeste 2027",
@@ -957,7 +1064,7 @@
    "deadline": "2027-04-08",
    "deadline_type": "submission",
    "event_date": "2027-06-21",
-   "fee": null,
+   "fee": "valor aproximado",
    "id": 65,
    "kind": "event",
    "location": "Cannes, France",
@@ -969,7 +1076,26 @@
     "creative",
     "marketing"
    ],
-   "url": "https://aspirescapital.com/conferences/cannes-lions"
+   "url": "https://www.awardwatch.net/competitions/cannes-lions-design-2027"
+  },
+  "capeladoalto2027|competition|": {
+   "acronym": "Capela do Alto 2027",
+   "category": "grafico",
+   "deadline": "2027-01-08",
+   "deadline_type": "registration",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 414,
+   "kind": "competition",
+   "location": "Capela do Alto, Brasil",
+   "name": "Concurso Público para Designer Gráfico – Prefeitura de Capela do Alto",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "designer gráfico",
+    "concursos públicos"
+   ],
+   "url": "https://sosconcursos.com.br/sao-paulo/piracicaba/designer-grafico"
   },
   "caracasdesignweek2027|event|": {
    "acronym": "Caracas Design Week 2027",
@@ -1036,23 +1162,43 @@
    "deadline": "2027-05-10",
    "deadline_type": "registration",
    "event_date": "2027-05-10",
-   "fee": null,
+   "fee": "valor aproximado",
    "id": 19,
    "kind": "event",
-   "location": "Pittsburgh, USA",
-   "name": "ACM CHI 2027",
+   "location": "Pittsburgh, Pennsylvania, USA",
+   "name": "ACM CHI Conference 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "human-computer interaction",
     "research",
-    "design",
-    "AI"
+    "AI",
+    "design"
    ],
-   "url": "https://yingjinghuang.github.io/geo-deadlines/opportunity/chi-2027"
+   "url": "https://chi2027.acm.org"
+  },
+  "chilemonos2027|competition|": {
+   "acronym": "Chilemonos 2027",
+   "category": "motion",
+   "deadline": "2027-02-26",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 445,
+   "kind": "competition",
+   "location": "Santiago, Chile (híbrido)",
+   "name": "Chilemonos 2027 – Festival de Animação do Chile",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "curtas",
+    "qualificador Oscar",
+    "animação"
+   ],
+   "url": "https://www.audiovisualworld.com.br/eventos/chilemonos-2027-festival-de-anima%C3%A7%C3%A3o-do-chile-qualificador-do-oscar-abre-inscri%C3%A7%C5%93es"
   },
   "cidea2027|competition|": {
-   "acronym": "C‑IDEA 2027",
+   "acronym": "C-IDEA 2027",
    "category": "produto",
    "deadline": "2027-01-31",
    "deadline_type": "submission",
@@ -1061,13 +1207,13 @@
    "id": 52,
    "kind": "competition",
    "location": "online",
-   "name": "C‑IDEA 2027 Call for Entries",
+   "name": "C-IDEA 2027 Call for Entries",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "product design",
     "industrial design",
-    "graphic design"
+    "multidisciplinary"
    ],
    "url": "https://cidea-union.com/2027-call-for-entries"
   },
@@ -1080,14 +1226,14 @@
    "fee": null,
    "id": 307,
    "kind": "call",
-   "location": "Rio de Janeiro, Brasil",
-   "name": "Congresso Internacional de Design da Informação (CIDI) 2027",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "Congresso Internacional de Design da Informação",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "design da informação",
-    "visual communication",
-    "data visualization"
+    "informação",
+    "comunicação visual"
    ],
    "url": "https://design.com.br/inscricao-de-artigos-para-congresso-de-design-da-informacao"
   },
@@ -1146,7 +1292,8 @@
    "reminded": [],
    "topics": [
     "mobiliário doméstico",
-    "design contemporâneo"
+    "design contemporâneo",
+    "exposição"
    ],
    "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/ciff-guangzhou-2027-redefine-o-futuro-do-mobiliario-domestico-302963973.html"
   },
@@ -1171,31 +1318,6 @@
     "live-action"
    ],
    "url": "https://www.instagram.com/p/DgyRoyaGGSc"
-  },
-  "cinepe2027|event|": {
-   "acronym": "CINE/PE 2027",
-   "category": "motion",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": "2027-06-07",
-   "fee": "valor aproximado",
-   "id": 269,
-   "kind": "event",
-   "location": "Recife, Pernambuco, Brasil",
-   "name": "CINE/PE 2027 – Festival do Audiovisual",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "audiovisual",
-    "curtas",
-    "longas",
-    "animação"
-   ],
-   "url": "https://artequemoraaqui.com.br/cine-pe-2027-selecao-nacional-filmes"
   },
   "clerkenwelldesignweek2027|event|": {
    "acronym": "Clerkenwell Design Week 2027",
@@ -1347,19 +1469,38 @@
    "deadline": "2027-01-20",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
+   "fee": "valor aproximado",
    "id": 298,
    "kind": "competition",
    "location": "Italy (online submission)",
-   "name": "Compasso d'Oro 2027 Call for Entries",
+   "name": "Compasso d'Oro 2027 – Entry Submission",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "product",
-    "industrial",
-    "design"
+    "product design",
+    "industrial design",
+    "design awards"
    ],
    "url": "https://www.instagram.com/p/Dg0pCddDmTB"
+  },
+  "confef2027|competition|": {
+   "acronym": "CONFEF 2027",
+   "category": "grafico",
+   "deadline": "2027-01-11",
+   "deadline_type": "registration",
+   "event_date": "2027-03-07",
+   "fee": "gratuito",
+   "id": 413,
+   "kind": "competition",
+   "location": "Petrolina, Brasil",
+   "name": "Concurso de Designer Gráfico – CONFEF",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "designer gráfico",
+    "concurso público"
+   ],
+   "url": "https://www.instagram.com/designconcursos?hl=en"
   },
   "confefdesign2027|competition|": {
    "acronym": "CONFEF Design 2027",
@@ -1408,9 +1549,9 @@
    "acronym": "Config 2027",
    "category": "uiux",
    "deadline": "2027-05-25",
-   "deadline_type": "early_bird",
+   "deadline_type": "registration",
    "event_date": "2027-05-25",
-   "fee": "gratuito | ticket price varies",
+   "fee": null,
    "id": 177,
    "kind": "event",
    "location": "San Francisco, USA",
@@ -1420,8 +1561,7 @@
    "topics": [
     "product design",
     "design systems",
-    "prototyping",
-    "AI"
+    "prototyping"
    ],
    "url": "https://config.figma.com"
   },
@@ -1437,7 +1577,9 @@
    "location": "online",
    "name": "Consumidores 2027 Webinar",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "consumer research",
     "ux"
@@ -1467,22 +1609,21 @@
   "core77designawards2027|competition|": {
    "acronym": "Core77 Design Awards 2027",
    "category": "produto",
-   "deadline": "2027-02-27",
-   "deadline_type": "submission",
+   "deadline": "2027-01-29",
+   "deadline_type": "early_bird",
    "event_date": null,
    "fee": null,
    "id": 315,
    "kind": "competition",
-   "location": "online",
-   "name": "Core77 Design Awards",
+   "location": "Online, International",
+   "name": "Core77 Design Awards 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "design",
-    "innovation",
-    "product"
+    "innovation"
    ],
-   "url": "https://designawards.core77.com"
+   "url": "https://www.acompetitions.com/competition/core77-design-awards-2027"
   },
   "coucourtyard2027|competition|": {
    "acronym": "COU Courtyard 2027",
@@ -1543,36 +1684,33 @@
    ],
    "url": "https://cumulusassociation.org/events/cumulus-conferences/cumulus-rio-2027-shifting-patterns-of-design-diversity"
   },
-  "czechanimationfest2027|event|": {
-   "acronym": "Czech Animation Fest 2027",
+  "curtacinema2027|competition|": {
+   "acronym": "Curta Cinema 2027",
    "category": "motion",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-31",
    "deadline_type": "submission",
-   "event_date": "2027-05-04",
+   "event_date": null,
    "fee": "gratuito",
-   "id": 277,
-   "kind": "event",
-   "location": "Praga, República Tcheca",
-   "name": "Animation Film Festival – Czech Republic",
+   "id": 442,
+   "kind": "competition",
+   "location": "Rio de Janeiro, Brasil",
+   "name": "Festival Curta Cinema 2027 – 36ª edição",
    "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
+   "reminded": [],
    "topics": [
     "curtas",
-    "longas"
+    "audiovisual",
+    "animação"
    ],
-   "url": "https://www.animation-festivals.com/animation-film-festivals-2027"
+   "url": "https://caisdeoportunidades.com.br/chamadas/festival-curta-cinema"
   },
   "dadawards2027|competition|": {
    "acronym": "D&AD Awards 2027",
    "category": "grafico",
-   "deadline": "2027-04-07",
+   "deadline": "2027-04-14",
    "deadline_type": "submission",
-   "event_date": "2027-06-28",
-   "fee": null,
+   "event_date": null,
+   "fee": "valor aproximado",
    "id": 7,
    "kind": "competition",
    "location": "London, United Kingdom",
@@ -1580,11 +1718,11 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "design",
     "advertising",
+    "design",
     "creative"
    ],
-   "url": "https://www.acompetitions.com/competition/sienawards"
+   "url": "https://media.dandad.org/documents/Entry_Kit_2027_ENG_2411.pdf"
   },
   "dalialliance2027|competition|": {
    "acronym": "DALI Alliance 2027",
@@ -1599,7 +1737,8 @@
    "name": "DALI Alliance – Interior/Furniture Design Deadline",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "interior",
@@ -1672,8 +1811,8 @@
    "category": "motion",
    "deadline": "2027-07-19",
    "deadline_type": "submission",
-   "event_date": null,
-   "fee": null,
+   "event_date": "2027-01-28",
+   "fee": "gratuito",
    "id": 274,
    "kind": "competition",
    "location": "online",
@@ -1681,9 +1820,9 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "motion",
     "animation",
-    "design"
+    "motion graphics",
+    "digital art"
    ],
    "url": "https://www.creativereview.co.uk/design-in-motion-festival-2027-submissions-call"
   },
@@ -1707,8 +1846,27 @@
    ],
    "url": "https://www.creativereview.co.uk/design-in-motion-festival-2027-submissions-call"
   },
+  "demoshowcase2027|event|": {
+   "acronym": "Demo Showcase 2027",
+   "category": "motion",
+   "deadline": "2027-01-28",
+   "deadline_type": "registration",
+   "event_date": "2027-01-28",
+   "fee": "gratuito",
+   "id": 436,
+   "kind": "event",
+   "location": "online (public space streaming)",
+   "name": "Design in Motion Festival – Public Showcase",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "motion design",
+    "digital installations"
+   ],
+   "url": "https://www.facebook.com/studiodumbar/videos/demo-open-call-starts-nowsubmit-your-workdeadline-for-submission-19-july-2026-de/1826406901382180"
+  },
   "desencaixa2027|competition|": {
-   "acronym": "DES-ENCAIXA 2027",
+   "acronym": "DES‑ENCAIXA 2027",
    "category": "motion",
    "deadline": "2027-08-31",
    "deadline_type": "submission",
@@ -1717,13 +1875,13 @@
    "id": 339,
    "kind": "competition",
    "location": "Santa Catarina, Brasil",
-   "name": "DES-ENCAIXA Festival de Cinema Queer 2027",
+   "name": "DES‑ENCAIXA Festival de Cinema Queer 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
+    "cinema queer",
     "curtas",
     "longas",
-    "LGBTQIAPN+",
     "animação"
    ],
    "url": "https://caisdeoportunidades.com.br/chamadas/des-encaixa-festival-de-cinema-queer"
@@ -1748,6 +1906,26 @@
    ],
    "url": "https://www.designnews.com/electronics/designcon-2027-opens-call-for-abstracts"
   },
+  "designdiscoveryawards2026|competition|": {
+   "acronym": "Design Discovery Awards 2026",
+   "category": "moveis",
+   "deadline": "2027-01-05",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "valor aproximado",
+   "id": 428,
+   "kind": "competition",
+   "location": "online",
+   "name": "Design Discovery Awards 2026 (Season 2)",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "furniture",
+    "product",
+    "UK"
+   ],
+   "url": "https://www.awardwatch.net"
+  },
   "designersinresidence2027|grant|": {
    "acronym": "Designers in Residence 2027",
    "category": "produto",
@@ -1757,16 +1935,15 @@
    "fee": "gratuito",
    "id": 203,
    "kind": "grant",
-   "location": "Pforzheim, Germany",
-   "name": "Designers in Residence – Pforzheim International Design Scholarship",
+   "location": "Pforzheim, Alemanha",
+   "name": "Designers in Residence – Pforzheim",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "residency",
     "product design",
-    "young designers"
+    "residency"
    ],
-   "url": "https://www.belasartes.ulisboa.pt/ofertasexternas"
+   "url": "https://www.belasartes.ulisboa.pt/en/ofertasexternas"
   },
   "designeuropa2027|competition|": {
    "acronym": "DesignEuropa 2027",
@@ -1790,7 +1967,7 @@
   },
   "designeuropaawards2027|competition|": {
    "acronym": "DesignEuropa Awards 2027",
-   "category": "grafico",
+   "category": "moveis",
    "deadline": "2027-02-14",
    "deadline_type": "submission",
    "event_date": null,
@@ -1802,11 +1979,31 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
+    "furniture",
     "industrial design",
-    "product design",
-    "visual design"
+    "EU"
    ],
-   "url": "https://wisevoter.com/world/2026/11/12/euipo-opens-designeuropa-awards-2027-entries"
+   "url": "https://www.awardwatch.net/competitions/designeuropa-awards-2027"
+  },
+  "designforfreedom2027|competition|": {
+   "acronym": "Design for Freedom 2027",
+   "category": "grafico",
+   "deadline": "2027-04-07",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 451,
+   "kind": "competition",
+   "location": "Online, International",
+   "name": "Design for Freedom Competition 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "social impact",
+    "graphic",
+    "product"
+   ],
+   "url": "https://www.acompetitions.com"
   },
   "designinmotion2027|competition|": {
    "acronym": "Design in Motion 2027",
@@ -1908,6 +2105,26 @@
    ],
    "url": "https://rgd.ca/connecting-learning/community/volunteering/call-for-speakers-share-your-insights-through-the-rgd"
   },
+  "designvanguard2027|grant|": {
+   "acronym": "Design Vanguard 2027",
+   "category": "moveis",
+   "deadline": "2027-04-01",
+   "deadline_type": "grant",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 430,
+   "kind": "grant",
+   "location": "USA / International",
+   "name": "Design Vanguard 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "young agency",
+    "architecture",
+    "design"
+   ],
+   "url": "https://blog-espritdesign.com/actus/appel-a-projet/appels-a-projets-design-2027-15-concours-bourses-et-residences-a-ne-pas-rater-cet-hiver-91982"
+  },
   "designverseawards20262027|competition|": {
    "acronym": "Designverse Awards 2026‑2027",
    "category": "grafico",
@@ -1930,47 +2147,23 @@
   },
   "designverseawards2027|competition|": {
    "acronym": "Designverse Awards 2027",
-   "category": "grafico",
+   "category": "produto",
    "deadline": "2027-01-27",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
+   "fee": "gratuito",
    "id": 221,
    "kind": "competition",
-   "location": "Online, worldwide",
+   "location": "Online",
    "name": "Designverse Awards 2026–2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "design",
-    "innovation",
-    "product"
+    "product",
+    "innovation"
    ],
    "url": "https://www.futuristarchitecture.com/133178-designverse-awards-2026-2027-call-for-entries.html"
-  },
-  "designweekbrazil2027|call|": {
-   "acronym": "Design Week Brazil 2027",
-   "category": "moveis",
-   "deadline": "2026-12-31",
-   "deadline_type": "speaker",
-   "event_date": "2027-03-15",
-   "fee": "gratuito",
-   "id": 323,
-   "kind": "call",
-   "location": "online",
-   "name": "Design Week Brazil 2027 – Call for Speakers",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design",
-    "innovation",
-    "sustainability"
-   ],
-   "url": "https://www.dressall.com.br/calendario-de-eventos-de-arquitetura-e-iluminacao-2027.htm"
   },
   "designweekendsopaulo2027|event|": {
    "acronym": "Design Weekend São Paulo 2027",
@@ -2081,14 +2274,14 @@
    "fee": "gratuito",
    "id": 375,
    "kind": "call",
-   "location": "Linz, Áustria",
-   "name": "DLCON 2027 Call for Proposals",
+   "location": "Linz, Austria",
+   "name": "DLCON 2027 – Call for Speakers",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "product design",
     "industrial design",
-    "workshops"
+    "innovation"
    ],
    "url": "https://www.dlcon.at/Speakers.dc.html"
   },
@@ -2232,29 +2425,6 @@
    ],
    "url": "https://ecdd.infnet.edu.br/rj/faculdade/design-de-animacao"
   },
-  "ecddlive2027|workshop|": {
-   "acronym": "ECDD Live 2027",
-   "category": "motion",
-   "deadline": "2027-01-01",
-   "deadline_type": "registration",
-   "event_date": "2027-01-01",
-   "fee": "valor aproximado",
-   "id": 148,
-   "kind": "workshop",
-   "location": "online",
-   "name": "Faculdade Design de Animação | ECDD Live",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "animação 2D",
-    "animação 3D"
-   ],
-   "url": "https://ecdd.com.br/faculdade/design-de-animacao-ead"
-  },
   "ecr2027|event|": {
    "acronym": "ECRÃ 2027",
    "category": "motion",
@@ -2281,7 +2451,7 @@
    "deadline": "2027-02-11",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "valor aproximado",
+   "fee": null,
    "id": 283,
    "kind": "competition",
    "location": "London, United Kingdom",
@@ -2290,9 +2460,50 @@
    "reminded": [],
    "topics": [
     "healthcare design",
-    "interior design"
+    "product design",
+    "environmental design"
    ],
    "url": "https://www.europeanhealthcaredesign.eu/images/uploads/docs/EHD2027_Awards_Call_for_Entries.pdf"
+  },
+  "elev8designawards2027|competition|": {
+   "acronym": "Elev8 Design Awards 2027",
+   "category": "moveis",
+   "deadline": "2027-01-22",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 447,
+   "kind": "competition",
+   "location": "Online",
+   "name": "Elev8 Design Awards 2027 – BD+C and BUILDINGS Call",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "architecture",
+    "interior",
+    "furniture"
+   ],
+   "url": "https://construbim.com/news-post.php?slug=bdc-elev8-design-awards-2027-deadline-22-january-2027"
+  },
+  "epda2027|competition|": {
+   "acronym": "EPDA 2027",
+   "category": "produto",
+   "deadline": "2027-05-07",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "valor aproximado",
+   "id": 422,
+   "kind": "competition",
+   "location": "online",
+   "name": "European Product Design Award 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "product",
+    "industrial",
+    "innovation"
+   ],
+   "url": "https://www.awardwatch.net/competitions/european-product-design-award-2027"
   },
   "especializaouel2027|call|": {
    "acronym": "Especialização UEL 2027",
@@ -2346,7 +2557,9 @@
    "location": "Rio de Janeiro, Brasil",
    "name": "Call for Papers 2027 – Estudos em Design",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "design research",
     "design theory",
@@ -2366,7 +2579,9 @@
    "location": "online",
    "name": "Call for Papers 2027 – Estudos em Design",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "research",
     "academic",
@@ -2379,8 +2594,8 @@
    "category": "grafico",
    "deadline": "2027-02-12",
    "deadline_type": "submission",
-   "event_date": "2027-05-20",
-   "fee": "valor aproximado",
+   "event_date": null,
+   "fee": null,
    "id": 282,
    "kind": "competition",
    "location": "online",
@@ -2390,9 +2605,29 @@
    "topics": [
     "branding",
     "visual identity",
-    "communication"
+    "packaging"
    ],
    "url": "https://europeandesign.org/enter"
+  },
+  "exporevestir2027|event|": {
+   "acronym": "Expo Revestir 2027",
+   "category": "moveis",
+   "deadline": "2027-02-24",
+   "deadline_type": "registration",
+   "event_date": "2027-02-22",
+   "fee": "gratuito",
+   "id": 432,
+   "kind": "event",
+   "location": "São Paulo, Brasil",
+   "name": "Projeto Comprador Expo Revestir 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "exposição",
+    "negócios",
+    "mobiliário"
+   ],
+   "url": "https://abimovel.com/exclusividade-brazilian-furniture-termometro-das-exportacoes-brasileiras-de-moveis-e-colchoes-revela-crescimento-de-38-em-2024-2"
   },
   "faculdademlis2027|workshop|": {
    "acronym": "Faculdade Méliès 2027",
@@ -2415,7 +2650,7 @@
    "url": "https://melies.com/cursos/graduacao/design-de-animacao"
   },
   "fantasticbrasil2027|competition|": {
-   "acronym": "FANTASTIC:BRASIL 2027",
+   "acronym": "Fantastic Brasil 2027",
    "category": "motion",
    "deadline": "2027-06-30",
    "deadline_type": "submission",
@@ -2424,39 +2659,17 @@
    "id": 336,
    "kind": "competition",
    "location": "Rio de Janeiro, Brasil",
-   "name": "FANTASTIC:BRASIL 2027 – Festival Internacional de Cinema Fantástico do Brasil",
+   "name": "Fantastic: Brasil 2027 – Festival Internacional de Cinema Fantástico",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "fantasia",
+    "cinema fantástico",
     "curtas",
+    "médias",
+    "longas",
     "animação"
    ],
    "url": "https://caisdeoportunidades.com.br/chamadas/fantastic-brasil"
-  },
-  "favexposies2027|call|": {
-   "acronym": "FAV Exposições 2027",
-   "category": "grafico",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 294,
-   "kind": "call",
-   "location": "Belo Horizonte, Brasil",
-   "name": "Programa de Exposições 2027 - Galeria da FAV/UFG",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "exposição",
-    "design gráfico",
-    "ilustração"
-   ],
-   "url": "https://fav.ufg.br"
   },
   "fda2027|competition|": {
    "acronym": "FDA 2027",
@@ -2520,30 +2733,6 @@
     "business"
    ],
    "url": "https://www.linkedin.com/in/vinicius-zambaldi-b2b518192"
-  },
-  "femi2027|competition|": {
-   "acronym": "FEMI 2027",
-   "category": "motion",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 341,
-   "kind": "competition",
-   "location": "Guadalupe, México",
-   "name": "FEMI 2027 – 31º Festival Regional e Internacional de Cinema",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "curtas",
-    "longas",
-    "animação"
-   ],
-   "url": "https://caisdeoportunidades.com.br/chamadas/femi-festival-regional-e-internacional-de-cinema"
   },
   "femur2027|event|": {
    "acronym": "FEMUR 2027",
@@ -2637,7 +2826,7 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "arte digital",
+    "arte",
     "tecnologia",
     "design gráfico",
     "new media"
@@ -2747,46 +2936,22 @@
    ],
    "url": "https://www.futureproductdays.com/for-whom/fpd-for-ux-designers"
   },
-  "frenchdesignawards2026|competition|": {
-   "acronym": "French Design Awards 2026",
-   "category": "grafico",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "null",
-   "id": 396,
-   "kind": "competition",
-   "location": "online",
-   "name": "French Design Awards – Season 2",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "graphic",
-    "product",
-    "industrial"
-   ],
-   "url": "https://www.artjobs.com/open-calls/call-entries/united-states-international/83995/2026-french-design-awards-season-2"
-  },
   "frenchdesignawards2027|competition|": {
    "acronym": "French Design Awards 2027",
    "category": "uiux",
    "deadline": "2027-01-21",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
+   "fee": null,
    "id": 184,
    "kind": "competition",
-   "location": "online",
-   "name": "French Design Awards 2027",
+   "location": "Paris, France",
+   "name": "French Design Awards 2027 – UI/UX Category",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "uiux",
-    "product design"
+    "UI design",
+    "UX design"
    ],
    "url": "https://competitions.archi/competition/2027-french-design-awards"
   },
@@ -2839,15 +3004,16 @@
    "fee": "gratuito",
    "id": 95,
    "kind": "event",
-   "location": "Milan, Italy",
-   "name": "Fuorisalone Milan Design Week 2027",
+   "location": "Milão, Itália",
+   "name": "Milan Design Week Fuorisalone 2027",
    "parent_conference": "Salone del Mobile Milano 2027",
    "reminded": [],
    "topics": [
-    "design",
-    "exhibition"
+    "exhibition",
+    "installations",
+    "design"
    ],
-   "url": "https://www.fuorisalone.it/en"
+   "url": "https://www.fuorisalone.it/en/world-design-events/article/9/salone-del-mobile"
   },
   "furnituresalon2027|event|": {
    "acronym": "Furniture Salon 2027",
@@ -2901,7 +3067,9 @@
    "location": "Online",
    "name": "Good Design Award 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "design",
@@ -2909,47 +3077,23 @@
    ],
    "url": "https://gooddesignawards.org"
   },
-  "googlesprintresidency2027|grant|": {
-   "acronym": "Google Sprint Residency 2027",
-   "category": "produto",
-   "deadline": "2026-12-31",
-   "deadline_type": "grant",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 130,
-   "kind": "grant",
-   "location": "online",
-   "name": "Google Design Sprint Residency – Latin America 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design sprint",
-    "product",
-    "ux"
-   ],
-   "url": "https://design.google.com/sprint-residency/latin-america-2027"
-  },
   "graphisdesign2028|competition|": {
    "acronym": "Graphis Design 2028",
    "category": "grafico",
    "deadline": "2027-03-02",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "valor aproximado",
+   "fee": "null",
    "id": 24,
    "kind": "competition",
    "location": "Online",
-   "name": "Graphis Design 2028 Competition",
+   "name": "Graphis Design 2028 – Submission Deadline",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "graphic",
-    "visual communication",
-    "advertising"
+    "poster",
+    "visual communication"
    ],
    "url": "https://graphis.com/competitions/call-for-entries?id=9206"
   },
@@ -3034,23 +3178,43 @@
   },
   "grippin2027|competition|": {
    "acronym": "grippin’ 2027",
-   "category": "produto",
+   "category": "motion",
    "deadline": "2027-04-30",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": null,
+   "fee": "gratuito",
    "id": 353,
    "kind": "competition",
-   "location": "Online",
-   "name": "grippin’ Design Challenge 2027",
+   "location": "Online, International",
+   "name": "grippin’ Design Challenge",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "product design",
-    "innovation",
-    "industrial design"
+    "motion",
+    "animation",
+    "interactive"
    ],
    "url": "https://www.designboom.com/tag/furuya-design"
+  },
+  "happyvalleyanimation2027|call|": {
+   "acronym": "Happy Valley Animation 2027",
+   "category": "motion",
+   "deadline": "2027-01-15",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 437,
+   "kind": "call",
+   "location": "USA (online submission)",
+   "name": "Happy Valley Animation Festival 2027 – Call for Entries",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "animation",
+    "festival",
+    "shorts"
+   ],
+   "url": "https://opportuning.art/opportunity/95729389-de05-4801-9bc9-abffa5f70b3d"
   },
   "happyvalleyanimation2027|competition|": {
    "acronym": "Happy Valley Animation 2027",
@@ -3064,7 +3228,9 @@
    "location": "online",
    "name": "Happy Valley Animation Festival 2027 – Call for Entries",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animation",
     "short films",
@@ -3084,7 +3250,9 @@
    "location": "Happy Valley, USA (online possible)",
    "name": "Happy Valley Animation Festival 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animation",
     "motion graphics",
@@ -3104,7 +3272,9 @@
    "location": "online",
    "name": "Happy Valley Animation Festival 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animation",
     "motion graphics"
@@ -3151,42 +3321,21 @@
    ],
    "url": "https://home.hausdecorshow.com.br"
   },
-  "hawaexpo2027|event|": {
-   "acronym": "HawaExpo 2027",
-   "category": "moveis",
-   "deadline": "2027-01-01",
-   "deadline_type": "registration",
-   "event_date": null,
-   "fee": "gratuito | valor aproximado | null",
-   "id": 200,
-   "kind": "event",
-   "location": "Saigon Exhibition & Convention Center, Ho Chi Minh City, Vietnam",
-   "name": "HawaExpo 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "home decor",
-    "interior design"
-   ],
-   "url": "https://www.nfeiras.com/decoraca-casas"
-  },
   "hvaf2027|competition|": {
    "acronym": "HVAF 2027",
    "category": "motion",
    "deadline": "2027-01-15",
    "deadline_type": "submission",
-   "event_date": "2027-04-10",
+   "event_date": null,
    "fee": "gratuito",
    "id": 327,
    "kind": "competition",
    "location": "Happy Valley, China",
    "name": "Happy Valley Animation Festival 2027 – Call for Entries",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animation",
     "motion graphics"
@@ -3257,8 +3406,8 @@
    "category": "motion",
    "deadline": "2027-08-02",
    "deadline_type": "submission",
-   "event_date": "2027-08-11",
-   "fee": "gratuito",
+   "event_date": null,
+   "fee": "valor aproximado (US$)",
    "id": 266,
    "kind": "competition",
    "location": "online",
@@ -3266,11 +3415,10 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "animation",
-    "motion graphics",
+    "motion design",
     "digital art"
    ],
-   "url": "https://www.creativeawards.international/category/animation"
+   "url": "https://www.creativeawards.international/category/motiondesign"
   },
   "icamotiondesign2027|competition|": {
    "acronym": "ICA Motion Design 2027",
@@ -3406,7 +3554,8 @@
    "reminded": [],
    "topics": [
     "product development",
-    "design engineering"
+    "design engineering",
+    "innovation"
    ],
    "url": "https://v0-academic-world-research.vercel.app/conference/101790718"
   },
@@ -3471,24 +3620,21 @@
   },
   "idea2027|competition|": {
    "acronym": "IDEA 2027",
-   "category": "grafico",
-   "deadline": "2027-01-01",
+   "category": "produto",
+   "deadline": "2027-03-12",
    "deadline_type": "submission",
    "event_date": null,
    "fee": "null",
-   "id": 161,
+   "id": 450,
    "kind": "competition",
-   "location": "Online, worldwide",
-   "name": "IDEA 2027 – Call for Entries Opening",
+   "location": "Online",
+   "name": "International Design Excellence Awards (IDEA) – Late Entry",
    "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
+   "reminded": [],
    "topics": [
-    "industrial design",
-    "product design"
+    "product",
+    "industrial",
+    "design"
    ],
    "url": "https://idea.secure-platform.com"
   },
@@ -3517,14 +3663,15 @@
    "deadline": "2027-01-08",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "170 USD (first project)",
+   "fee": "$170",
    "id": 157,
    "kind": "competition",
    "location": "online",
-   "name": "International Excellence Awards 2027 – Branding & Graphic Design Category",
+   "name": "International Excellence Awards – Branding & Graphic Design Category",
    "parent_conference": null,
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "branding",
@@ -3633,6 +3780,25 @@
    ],
    "url": "https://www.dezeen.com/competitions/stage/calls-for-entries"
   },
+  "ifdesignawardnight2027|event|": {
+   "acronym": "iF Design Award Night 2027",
+   "category": "grafico",
+   "deadline": "2027-04-26",
+   "deadline_type": "event",
+   "event_date": "2027-04-26",
+   "fee": "valor aproximado",
+   "id": 452,
+   "kind": "event",
+   "location": "Berlin, Germany",
+   "name": "iF Design Award Night 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "design award",
+    "ceremony"
+   ],
+   "url": "https://ifdesign.com/en/architecture-call-for-entries"
+  },
   "ifdesignstudentaward2027|competition|": {
    "acronym": "iF Design Student Award 2027",
    "category": "produto",
@@ -3667,9 +3833,9 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "product",
-    "industrial",
-    "student"
+    "student",
+    "product design",
+    "industrial design"
    ],
    "url": "https://www.tinyfish.ai/blog/design-competitions-for-students"
   },
@@ -3687,29 +3853,50 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "student work",
-    "product design",
-    "graphic design"
+    "student design",
+    "graphic design",
+    "product design"
    ],
    "url": "https://assets.ctfassets.net/9el74s703hin/2Bvk6V5vFm0H81RJ6R3J4S/ed14d5c4afdd5bd241fade3b8450db6e/PI_iF_DESIGN_STUDENT_AWARD_2027__Kickoff_EN.pdf"
+  },
+  "iftrendconference2027|event|": {
+   "acronym": "iF Trend Conference 2027",
+   "category": "grafico",
+   "deadline": "2027-04-27",
+   "deadline_type": "event",
+   "event_date": "2027-04-27",
+   "fee": "valor aproximado",
+   "id": 453,
+   "kind": "event",
+   "location": "Berlin, Germany",
+   "name": "iF Design Trend Conference 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "trend",
+    "design",
+    "networking"
+   ],
+   "url": "https://ifdesign.com/en/architecture-call-for-entries"
   },
   "ihc2027|event|": {
    "acronym": "IHC 2027",
    "category": "uiux",
-   "deadline": "2027-10-18",
-   "deadline_type": "registration",
+   "deadline": "2027-08-31",
+   "deadline_type": "submission",
    "event_date": "2027-10-18",
-   "fee": null,
+   "fee": "gratuito",
    "id": 73,
    "kind": "event",
-   "location": "Aracaju, Brazil",
+   "location": "Aracaju, Brasil",
    "name": "XXVI Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais — IHC 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "interação humano-computador",
     "usabilidade",
-    "UX"
+    "UX",
+    "design de interface"
    ],
    "url": "https://www.mapadasfeiras.com.br/evento/ihc-sbc-2027"
   },
@@ -3759,7 +3946,7 @@
    "deadline": "2027-01-31",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "valor aproximado",
+   "fee": null,
    "id": 222,
    "kind": "competition",
    "location": "online",
@@ -3767,10 +3954,10 @@
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "branding",
     "graphic design",
+    "branding",
     "illustration",
-    "digital design"
+    "typography"
    ],
    "url": "https://feridundemir.org/2026/08/02/indigo-design-award-2027"
   },
@@ -3796,23 +3983,24 @@
   },
   "insense2027|competition|": {
    "acronym": "IN:SENSE 2027",
-   "category": "produto",
+   "category": "motion",
    "deadline": "2027-01-31",
    "deadline_type": "submission",
    "event_date": null,
    "fee": "gratuito",
    "id": 378,
    "kind": "competition",
-   "location": "online",
+   "location": "Online",
    "name": "IN:SENSE Design Award 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "sensory design",
-    "product design",
-    "young talent"
+    "sensory",
+    "multisensory",
+    "interaction",
+    "AI"
    ],
-   "url": "https://www.designacademy.nl/page/10885/open-calls-opportunities"
+   "url": "https://www.e-architect.com/architecture-competitions"
   },
   "inshadow2027|call|": {
    "acronym": "InShadow 2027",
@@ -3915,6 +4103,45 @@
    ],
    "url": "https://intdesignaward.com/int-interior-design-awards-2027-call-for-entries-now-open"
   },
+  "ip2027|grant|lanterna mág": {
+   "acronym": "IPÊ 2027",
+   "category": "motion",
+   "deadline": "2027-01-31",
+   "deadline_type": "grant",
+   "event_date": "2027-05-03",
+   "fee": "gratuito",
+   "id": 443,
+   "kind": "grant",
+   "location": "Goiânia, Brasil (online applications)",
+   "name": "Incubadora IPÊ – Lanterna Mágica 2027",
+   "parent_conference": "Lanterna Mágica Festival",
+   "reminded": [],
+   "topics": [
+    "incubação",
+    "desenvolvimento de projeto",
+    "animação"
+   ],
+   "url": "https://www.instagram.com/reel/DhAhaFXtwUq"
+  },
+  "ixdainteractionawards2027|competition|": {
+   "acronym": "IxDA Interaction Awards 2027",
+   "category": "uiux",
+   "deadline": "2027-01-27",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": null,
+   "id": 417,
+   "kind": "competition",
+   "location": "online",
+   "name": "Interaction Awards 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "interaction design",
+    "user experience"
+   ],
+   "url": "http://awards.ixda.org/enter.html"
+  },
   "jamesdysonaward2027|competition|": {
    "acronym": "James Dyson Award 2027",
    "category": "produto",
@@ -3924,17 +4151,16 @@
    "fee": null,
    "id": 316,
    "kind": "competition",
-   "location": "online",
-   "name": "James Dyson Award",
+   "location": "Online, International",
+   "name": "James Dyson Award 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "design",
-    "innovation",
-    "product",
-    "technology"
+    "engineering",
+    "innovation"
    ],
-   "url": "https://www.idsa.org/IDEA"
+   "url": "https://yatramap.codeyatranp.com/opportunities/james-dyson-award-2027"
   },
   "jkaya2027|competition|": {
    "acronym": "JK AYA 2027",
@@ -3955,47 +4181,22 @@
    ],
    "url": "https://www.onedigital.co.in/architecture-and-design-awards-2027"
   },
-  "kbis2027|event|": {
-   "acronym": "KBIS 2027",
-   "category": "moveis",
-   "deadline": "2027-01-01",
-   "deadline_type": "registration",
-   "event_date": null,
-   "fee": "gratuito | valor aproximado | null",
-   "id": 319,
-   "kind": "event",
-   "location": "Las Vegas Convention Center, Las Vegas, EUA",
-   "name": "KBIS 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "home design",
-    "office design",
-    "bathrooms"
-   ],
-   "url": "https://www.nfeiras.com/office-design"
-  },
   "laaf2027|competition|": {
    "acronym": "LAAF 2027",
    "category": "motion",
    "deadline": "2027-11-05",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "US$16 (early), US$26 (mid), US$36 (late)",
+   "fee": "US$16–36 (tiered by date)",
    "id": 326,
    "kind": "competition",
    "location": "Los Angeles, USA",
-   "name": "Los Angeles Animation Festival 2027: Short Film and Motion Design Call Competition",
+   "name": "Los Angeles Animation Festival 2027 – Short Film and Motion Design Call",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "short film",
-    "motion design",
-    "animation"
+    "motion design"
    ],
    "url": "https://www.instagram.com/p/Dg_PxGTiIGa"
   },
@@ -4022,26 +4223,24 @@
   "lanternamgica2027|competition|": {
    "acronym": "Lanterna Mágica 2027",
    "category": "motion",
-   "deadline": "2027-01-10",
+   "deadline": "2027-01-25",
    "deadline_type": "submission",
-   "event_date": "2027-05-03",
+   "event_date": null,
    "fee": "gratuito",
    "id": 102,
    "kind": "competition",
    "location": "Goiânia, Brasil",
-   "name": "9º Lanterna Mágica – Festival Internacional de Animação de Goiânia",
+   "name": "Lanterna Mágica Festival 2027 – Goiânia International Animation Fest",
    "parent_conference": null,
-   "reminded": [
-    14
-   ],
+   "reminded": [],
    "topics": [
     "animação",
     "curtas",
     "longas",
-    "estudantis",
-    "internacionais"
+    "séries",
+    "consultoria"
    ],
-   "url": "https://lanternamagicafestival.com.br/en"
+   "url": "https://lanternamagicafestival.com.br"
   },
   "lanternamgica2027|event|": {
    "acronym": "Lanterna Mágica 2027",
@@ -4123,6 +4322,25 @@
     "young designers",
     "architecture",
     "product"
+   ],
+   "url": "https://bustler.net/competitions/10767/call-for-entries-league-prize-2027-demo"
+  },
+  "leagueprize2027|competition|architectura": {
+   "acronym": "League Prize 2027",
+   "category": "produto",
+   "deadline": "2027-01-26",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 425,
+   "kind": "competition",
+   "location": "New York, United States",
+   "name": "League Prize 2027 – Demo Category",
+   "parent_conference": "Architectural League of New York",
+   "reminded": [],
+   "topics": [
+    "architecture",
+    "product design"
    ],
    "url": "https://bustler.net/competitions/10767/call-for-entries-league-prize-2027-demo"
   },
@@ -4212,20 +4430,21 @@
   },
   "livhospitalityawards2027|competition|": {
    "acronym": "LIV Hospitality Awards 2027",
-   "category": "grafico",
+   "category": "moveis",
    "deadline": "2027-01-31",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "CHF 240 (professional) / CHF 70 (student)",
+   "fee": "valor aproximado",
    "id": 400,
    "kind": "competition",
-   "location": "Online, worldwide",
-   "name": "LIV Hospitality Design Awards 2027 – Final Deadline",
+   "location": "Online",
+   "name": "LIV Hospitality Design Awards 2027 – Programme Close",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "hospitality",
-    "interior design"
+    "interior",
+    "product"
    ],
    "url": "https://www.onedigital.co.in/how-to-apply-liv-hospitality-design-awards"
   },
@@ -4395,6 +4614,26 @@
    ],
    "url": "https://designweekguide.com/milan-design-events"
   },
+  "mecal2027|competition|": {
+   "acronym": "Mecal 2027",
+   "category": "motion",
+   "deadline": "2027-02-23",
+   "deadline_type": "submission",
+   "event_date": "2027-05-20",
+   "fee": "gratuito",
+   "id": 446,
+   "kind": "competition",
+   "location": "Barcelona, Espanha",
+   "name": "Mecal 2027 – Festival de Curtas e Animação de Barcelona",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "curtas",
+    "animação",
+    "ficção"
+   ],
+   "url": "https://www.audiovisualworld.com.br/eventos/mecal-2027-festival-de-curtas-e-anima%C3%A7%C3%A3o-de-barcelona-abre-inscri%C3%A7%C3%B5es"
+  },
   "mercadoaudiovisual2027|call|rio2c 2027": {
    "acronym": "Mercado Audiovisual 2027",
    "category": "motion",
@@ -4520,6 +4759,26 @@
    ],
    "url": "https://www.annecyfestival.com/sites/default/files/2026-11/Reglement_Pitchs_Mifa_2027.pdf"
   },
+  "mifapitches2027|call|mifa – march": {
+   "acronym": "MIFA Pitches 2027",
+   "category": "motion",
+   "deadline": "2027-01-21",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 440,
+   "kind": "call",
+   "location": "Annecy, França",
+   "name": "MIFA Pitches 2027 – Pitching de Animação no Annecy",
+   "parent_conference": "MIFA – Marché International du Film d'Animation",
+   "reminded": [],
+   "topics": [
+    "animação",
+    "pitching",
+    "produção"
+   ],
+   "url": "https://www.audiovisualworld.com.br/eventos/mifa-pitches-2027-pitching-de-animação-em-annecy-abre-inscrições"
+  },
   "mifapitches2027|competition|mifa – march": {
    "acronym": "MIFA Pitches 2027",
    "category": "motion",
@@ -4600,6 +4859,26 @@
    ],
    "url": "https://easychair.org/cfp/MODE2027"
   },
+  "modecfp2027|call|mode motion ": {
+   "acronym": "MODE CFP 2027",
+   "category": "motion",
+   "deadline": "2027-03-01",
+   "deadline_type": "submission",
+   "event_date": "2027-06-10",
+   "fee": null,
+   "id": 439,
+   "kind": "call",
+   "location": "Singapore, Singapore",
+   "name": "MODE Motion Design Summit 2027 – Call for Papers",
+   "parent_conference": "MODE Motion Design Summit 2027",
+   "reminded": [],
+   "topics": [
+    "research",
+    "teaching frameworks",
+    "creative practice"
+   ],
+   "url": "https://easychair.org/cfp/MODE2027"
+  },
   "modesummit2027|call|": {
    "acronym": "MODE Summit 2027",
    "category": "motion",
@@ -4621,6 +4900,26 @@
    ],
    "url": "https://easychair.org/cfp/MODE2027"
   },
+  "modesummit2027|event|": {
+   "acronym": "MODE Summit 2027",
+   "category": "motion",
+   "deadline": "2027-06-10",
+   "deadline_type": "registration",
+   "event_date": "2027-06-10",
+   "fee": "valor aproximado",
+   "id": 435,
+   "kind": "event",
+   "location": "Singapore, Singapore",
+   "name": "Motion Design Education Summit 2027 – Breakout",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "kinetic typography",
+    "motion in UX/UI",
+    "spatial immersion"
+   ],
+   "url": "https://www.luminik.io/call-for-speakers/directory/motion-design-education-summit-2027-breakout"
+  },
   "moeedition92027|competition|": {
    "acronym": "MoE Edition 9 2027",
    "category": "moveis",
@@ -4640,76 +4939,24 @@
    ],
    "url": "https://www.dezeen.com/competitions/stage/calls-for-entries"
   },
-  "moinhocinefest2027|competition|": {
-   "acronym": "Moinho Cine Fest 2027",
+  "monstra2027|competition|": {
+   "acronym": "MONSTRA 2027",
    "category": "motion",
-   "deadline": "2026-12-31",
+   "deadline": "2027-10-11",
    "deadline_type": "submission",
-   "event_date": "2027-04-01",
-   "fee": "valor aproximado",
-   "id": 153,
+   "event_date": "2027-03-11",
+   "fee": "valor aproximado (taxa de inscrição por categoria)",
+   "id": 434,
    "kind": "competition",
-   "location": "Portugal",
-   "name": "Moinho Cine Fest 2027",
+   "location": "Lisbon, Portugal",
+   "name": "MONSTRA – Festival de Animação de Lisboa 2027",
    "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
+   "reminded": [],
    "topics": [
-    "animação",
-    "curtas",
+    "animation",
     "motion graphics"
    ],
-   "url": "https://www.animation-festivals.com/festivals-by-month"
-  },
-  "monolineawards2027|competition|": {
-   "acronym": "Monoline Awards 2027",
-   "category": "motion",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "$80 (late fee)",
-   "id": 41,
-   "kind": "competition",
-   "location": "Los Angeles, CA, USA",
-   "name": "Monoline Design Awards 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "design",
-    "visual communication",
-    "motion graphics"
-   ],
-   "url": "https://artisttrust.org/opportunities/2027-monoline-design-awards-calls-submissions"
-  },
-  "monolinedesignawards2027|competition|": {
-   "acronym": "Monoline Design Awards 2027",
-   "category": "grafico",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "null",
-   "id": 134,
-   "kind": "competition",
-   "location": "online",
-   "name": "Monoline Design Awards 2027 – Open Call",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "graphic",
-    "product"
-   ],
-   "url": "https://arts.ca.gov/opportunities?fwp_job_category_tags=artist-calls&fwp_job_disciplines=visual-arts"
+   "url": "https://www.casadaanimacao.pt/monstra-2027-call-for-entries"
   },
   "monstra2027|event|": {
    "acronym": "MONSTRA 2027",
@@ -4743,7 +4990,9 @@
    "location": "online",
    "name": "The Motion Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "motion design",
     "animation",
@@ -4763,7 +5012,9 @@
    "location": "online",
    "name": "The Motion Awards X",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "motion graphics",
     "title design",
@@ -4774,18 +5025,18 @@
   "motionnorth2027|event|": {
    "acronym": "Motion North 2027",
    "category": "motion",
-   "deadline": "2027-03-10",
+   "deadline": "2027-03-11",
    "deadline_type": "registration",
    "event_date": "2027-03-10",
    "fee": "valor aproximado",
    "id": 333,
    "kind": "event",
-   "location": "Europe (city not specified), Europe",
+   "location": "Copenhagen, Denmark",
    "name": "Motion North 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "motion design",
+    "motion graphics",
     "VFX",
     "animation"
    ],
@@ -4837,7 +5088,7 @@
    "deadline": "2027-02-25",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
+   "fee": null,
    "id": 204,
    "kind": "competition",
    "location": "online",
@@ -4846,7 +5097,6 @@
    "reminded": [],
    "topics": [
     "illustration",
-    "visual communication",
     "graphic design"
    ],
    "url": "https://www.infodesigners.eu/competitions/indigo-design-award-2027"
@@ -4870,30 +5120,6 @@
     "digital"
    ],
    "url": "https://www.artjobs.com/open-calls/call-entries/international-united-states/83995/2027-muse-design-awards"
-  },
-  "nationalhomeshow2027|event|": {
-   "acronym": "National Home Show 2027",
-   "category": "moveis",
-   "deadline": "2027-01-01",
-   "deadline_type": "registration",
-   "event_date": null,
-   "fee": "gratuito | valor aproximado | null",
-   "id": 321,
-   "kind": "event",
-   "location": "Enercare Centre, Toronto, Canadá",
-   "name": "National Home Show 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "home design",
-    "garden",
-    "construction"
-   ],
-   "url": "https://www.nfeiras.com/decoraca-casas"
   },
   "natureinmotion2027|call|": {
    "acronym": "Nature In Motion 2027",
@@ -4996,22 +5222,42 @@
    ],
    "url": "https://www.infodesigners.eu/architecture-competitions/2027-tokyo-design-awards"
   },
-  "nyproductdesignawards2027|competition|": {
-   "acronym": "NY Product Design Awards 2027",
+  "nypda2027|competition|": {
+   "acronym": "NY PDA 2027",
    "category": "produto",
-   "deadline": "2027-01-20",
+   "deadline": "2027-03-17",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "$229",
-   "id": 162,
+   "fee": "valor aproximado",
+   "id": 424,
    "kind": "competition",
-   "location": "Online, worldwide",
-   "name": "NY Product Design Awards 2027 – Regular Entry",
+   "location": "New York, United States",
+   "name": "NY Product Design Awards 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
     "product design",
-    "industrial design"
+    "innovation"
+   ],
+   "url": "https://caisdeoportunidades.com.br/premios/ny-product-design-awards-2027"
+  },
+  "nyproductdesignawards2027|competition|": {
+   "acronym": "NY Product Design Awards 2027",
+   "category": "produto",
+   "deadline": "2027-03-17",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "valor aproximado",
+   "id": 162,
+   "kind": "competition",
+   "location": "Online",
+   "name": "2027 NY Product Design Awards – Final Extension",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "product",
+    "industrial",
+    "innovation"
    ],
    "url": "https://www.artjobs.com/open-calls/call-entries/united-states-international/83995/2027-ny-product-design-awards"
   },
@@ -5056,24 +5302,42 @@
   "nyxdesignawards2027|competition|": {
    "acronym": "NYX Design Awards 2027",
    "category": "grafico",
-   "deadline": "2027-01-06",
+   "deadline": "2027-03-04",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
+   "fee": "gratuito",
    "id": 117,
    "kind": "competition",
-   "location": "Online, worldwide",
-   "name": "NYX Design Awards 2027 – Regular Entry",
+   "location": "Online",
+   "name": "2027 NYX Design Awards — International Call for Entries",
    "parent_conference": null,
-   "reminded": [
-    14,
-    7
-   ],
+   "reminded": [],
    "topics": [
-    "design",
-    "multidisciplinary"
+    "graphic",
+    "branding",
+    "illustration"
    ],
-   "url": "https://archidiaries.com/competitions/2027-nyx-design-awards-awards"
+   "url": "https://opportuning.art/opportunity/1cb7bca1-51b5-4070-9b2c-b67d39cc493f"
+  },
+  "oakspringfellowship2027|grant|": {
+   "acronym": "Oak Spring Fellowship 2027",
+   "category": "moveis",
+   "deadline": "2027-05-01",
+   "deadline_type": "grant",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 431,
+   "kind": "grant",
+   "location": "USA",
+   "name": "Oak Spring Young Designers Fellowship 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "young designers",
+    "furniture",
+    "career development"
+   ],
+   "url": "https://blog-espritdesign.com/actus/appel-a-projet/appels-a-projets-design-2027-15-concours-bourses-et-residences-a-ne-pas-rater-cet-hiver-91982"
   },
   "offfbarcelona2027|event|": {
    "acronym": "OFFF Barcelona 2027",
@@ -5092,7 +5356,8 @@
     "digital design",
     "creativity",
     "art",
-    "workshops"
+    "workshops",
+    "talks"
    ],
    "url": "https://hotelarclarambla.com/agenda/en/events/offf-barcelona-2027"
   },
@@ -5140,13 +5405,13 @@
   "pentawards2027|competition|": {
    "acronym": "Pentawards 2027",
    "category": "grafico",
-   "deadline": "2027-02-12",
+   "deadline": "2027-04-09",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": null,
+   "fee": "valor aproximado",
    "id": 8,
    "kind": "competition",
-   "location": "Online",
+   "location": "online",
    "name": "Pentawards 2027",
    "parent_conference": null,
    "reminded": [],
@@ -5155,7 +5420,7 @@
     "design",
     "branding"
    ],
-   "url": "https://award-service.net/en/award-deadlines"
+   "url": "https://pentawards.com/live/ja/page/jdoraw-2027"
   },
   "picto2027|call|pictoplasma ": {
    "acronym": "Picto 2027",
@@ -5416,30 +5681,6 @@
    ],
    "url": "https://www.creativelunchclub.com/guide/motion-design"
   },
-  "powerupfinland2027|call|": {
-   "acronym": "PowerUp! Finland 2027",
-   "category": "uiux",
-   "deadline": "2026-12-31",
-   "deadline_type": "speaker",
-   "event_date": null,
-   "fee": "gratuito",
-   "id": 301,
-   "kind": "call",
-   "location": "Helsínquia, Finlândia",
-   "name": "PowerUp! Meetup Finland – Call for Speakers",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "product",
-    "ux",
-    "innovation"
-   ],
-   "url": "https://spokeat.com/app/events"
-  },
   "prmiodesignliceu2027|competition|": {
    "acronym": "Prêmio Design Liceu 2027",
    "category": "grafico",
@@ -5471,7 +5712,7 @@
    "fee": "gratuito",
    "id": 289,
    "kind": "competition",
-   "location": "Online",
+   "location": "online",
    "name": "Prêmio Design MCB 14",
    "parent_conference": null,
    "reminded": [],
@@ -5520,6 +5761,27 @@
     "design systems"
    ],
    "url": "https://www.promptux.ai"
+  },
+  "quirinoforum2027|event|": {
+   "acronym": "Quirino Forum 2027",
+   "category": "motion",
+   "deadline": "2027-02-16",
+   "deadline_type": "registration",
+   "event_date": null,
+   "fee": "paga",
+   "id": 441,
+   "kind": "event",
+   "location": "Santa Cruz de Tenerife, Ilhas Canárias, Espanha",
+   "name": "Foro de Coproducción y Negocios Quirino 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "animação",
+    "coprodução",
+    "negócios",
+    "ibero-americana"
+   ],
+   "url": "https://portobelloprodutora.com/labs/foro-de-coproduccion-y-negocios-quirino-2027"
   },
   "rama2027|grant|": {
    "acronym": "RAMA 2027",
@@ -5590,16 +5852,18 @@
    "fee": "valor aproximado",
    "id": 251,
    "kind": "competition",
-   "location": "Essen, Alemanha",
+   "location": "online",
    "name": "Red Dot Award: Product Design 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "industrial",
     "design"
    ],
-   "url": "https://www.red-dot.org/award/product-design-2027"
+   "url": "https://www.awardwatch.net/competitions/red-dot-award-product-design-2027"
   },
   "reddotaward2027|competition|": {
    "acronym": "Red Dot Award 2027",
@@ -5613,7 +5877,9 @@
    "location": "Essen, Alemanha",
    "name": "Red Dot Award: Product Design 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "industrial design",
@@ -5664,22 +5930,42 @@
   "reddotdesignconcept2027|competition|": {
    "acronym": "Red Dot Design Concept 2027",
    "category": "produto",
-   "deadline": "2027-04-28",
+   "deadline": "2027-01-20",
    "deadline_type": "submission",
    "event_date": null,
    "fee": null,
    "id": 191,
    "kind": "competition",
-   "location": "Singapore, Singapore",
+   "location": "online",
    "name": "Red Dot Award: Design Concept 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "product",
-    "industrial",
-    "concept"
+    "concept",
+    "design innovation",
+    "future design"
    ],
-   "url": "https://www.awardwatch.net/competitions/red-dot-award-design-concept-2027"
+   "url": "https://www.red-dot.org/de/design-concept/dates-fees"
+  },
+  "reddotproductdesign2027|competition|": {
+   "acronym": "Red Dot Product Design 2027",
+   "category": "produto",
+   "deadline": "2027-01-15",
+   "deadline_type": "submission",
+   "event_date": "2027-07-13",
+   "fee": null,
+   "id": 426,
+   "kind": "competition",
+   "location": "online",
+   "name": "Red Dot Award: Product Design 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "product",
+    "industrial design",
+    "innovation"
+   ],
+   "url": "https://red-dot.org/award"
   },
   "resna2027|competition|": {
    "acronym": "RESNA 2027",
@@ -5696,7 +5982,8 @@
    "reminded": [],
    "topics": [
     "assistive technology",
-    "industrial design"
+    "product design",
+    "student"
    ],
    "url": "https://www.awardwatch.net/competitions/resna-student-design-challenge-2027"
   },
@@ -5715,10 +6002,29 @@
    "reminded": [],
    "topics": [
     "assistive technology",
-    "product",
-    "industrial"
+    "product design"
    ],
    "url": "https://www.awardwatch.net/competitions/resna-student-design-challenge-2027"
+  },
+  "resnastudentdesignchallenge2027|competition|": {
+   "acronym": "RESNA Student Design Challenge 2027",
+   "category": "moveis",
+   "deadline": "2027-02-14",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "gratuito",
+   "id": 429,
+   "kind": "competition",
+   "location": "online",
+   "name": "RESNA 2027 Student Design Challenge",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "assistive technology",
+    "furniture",
+    "student"
+   ],
+   "url": "https://www.awardwatch.net"
   },
   "rgd2027|call|designthinke": {
    "acronym": "RGD 2027",
@@ -5733,7 +6039,8 @@
    "name": "RGD Call for Speakers – DesignThinkers Vancouver 2027",
    "parent_conference": "DesignThinkers Vancouver",
    "reminded": [
-    14
+    14,
+    7
    ],
    "topics": [
     "design thinking",
@@ -5745,12 +6052,12 @@
    "acronym": "RIBA Awards 2027",
    "category": "produto",
    "deadline": "2027-01-14",
-   "deadline_type": "registration",
+   "deadline_type": "early_bird",
    "event_date": null,
-   "fee": "null",
+   "fee": "valor aproximado",
    "id": 398,
    "kind": "competition",
-   "location": "United Kingdom / International",
+   "location": "United Kingdom (online registration)",
    "name": "RIBA Awards 2027 – Early‑Bird Registration",
    "parent_conference": null,
    "reminded": [
@@ -5758,7 +6065,8 @@
    ],
    "topics": [
     "architecture",
-    "design"
+    "design",
+    "product"
    ],
    "url": "https://www.onedigital.co.in/architecture-and-design-awards-2027"
   },
@@ -5828,29 +6136,85 @@
    ],
    "url": "https://www.rio2c.com/mercado/regulamento-pitching-editorial"
   },
-  "riohomedesign2027|event|revest rio 2": {
-   "acronym": "Rio Home Design 2027",
-   "category": "moveis",
-   "deadline": "2027-01-01",
-   "deadline_type": "registration",
-   "event_date": null,
-   "fee": "gratuito | valor aproximado | null",
-   "id": 322,
-   "kind": "event",
-   "location": "Rio de Janeiro, Brasil",
-   "name": "Revest Rio Home Design Island",
-   "parent_conference": "Revest Rio 2027",
-   "reminded": [
-    14,
-    7,
-    2
-   ],
+  "rio2cmercadoaudiovisual2027|call|": {
+   "acronym": "Rio2C Mercado Audiovisual 2027",
+   "category": "motion",
+   "deadline": "2027-01-14",
+   "deadline_type": "submission",
+   "event_date": "2027-04-12",
+   "fee": "gratuito",
+   "id": 421,
+   "kind": "call",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "Rio2C Mercado Audiovisual 2027",
+   "parent_conference": null,
+   "reminded": [],
    "topics": [
-    "furniture",
-    "authorial design",
-    "contemporary living"
+    "audiovisual",
+    "film",
+    "media"
    ],
-   "url": "http://www.revestrio.com.br"
+   "url": "https://www.coisasdavida.net.br/2026/12/rio2c-2027-reformula-seu-mercado.html"
+  },
+  "rio2cpitchingeditorial2027|call|": {
+   "acronym": "Rio2C Pitching Editorial 2027",
+   "category": "grafico",
+   "deadline": "2027-01-14",
+   "deadline_type": "submission",
+   "event_date": "2027-04-12",
+   "fee": "gratuito",
+   "id": 418,
+   "kind": "call",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "Rio2C Pitching Editorial 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "editorial",
+    "publishing",
+    "literature"
+   ],
+   "url": "https://www.rio2c.com/mercado/regulamento-pitching-editorial"
+  },
+  "rio2cpitchingshow2027|call|": {
+   "acronym": "Rio2C PitchingShow 2027",
+   "category": "produto",
+   "deadline": "2027-01-14",
+   "deadline_type": "submission",
+   "event_date": "2027-04-12",
+   "fee": "gratuito",
+   "id": 420,
+   "kind": "call",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "Rio2C PitchingShow (Mercado da Música) 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "music",
+    "artist",
+    "performance"
+   ],
+   "url": "https://billboard.com.br/rio2c-2027-abre-inscricoes-no-mercado-da-musica"
+  },
+  "rio2cpitchingtalent2027|call|": {
+   "acronym": "Rio2C Pitching Talent 2027",
+   "category": "motion",
+   "deadline": "2027-01-14",
+   "deadline_type": "submission",
+   "event_date": "2027-04-14",
+   "fee": "gratuito",
+   "id": 419,
+   "kind": "call",
+   "location": "Rio de Janeiro, Brazil",
+   "name": "Rio2C Pitching Talent 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "audiovisual",
+    "content creation",
+    "production"
+   ],
+   "url": "https://www.rio2c.com/mercado/regulamento-pitching-talent"
   },
   "salodesign2027|competition|": {
    "acronym": "Salão Design 2027",
@@ -5867,7 +6231,8 @@
    "reminded": [],
    "topics": [
     "mobiliário",
-    "design latino-americano"
+    "design de produto",
+    "inovação"
    ],
    "url": "https://www.salaodesign.com.br/blog/inscricoes-entram-na-reta-final"
   },
@@ -5902,7 +6267,9 @@
    "location": "Gramado, Brasil",
    "name": "Salão de Gramado 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "móveis de design",
     "objetos decorativos"
@@ -5915,43 +6282,19 @@
    "deadline": "2027-04-13",
    "deadline_type": "registration",
    "event_date": "2027-04-13",
-   "fee": "aproximadamente €30 (bilhete de acesso ao público)",
+   "fee": null,
    "id": 31,
    "kind": "event",
-   "location": "Milão, Itália",
+   "location": "Rho, Itália",
    "name": "Salone del Mobile Milano 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "mobiliário",
-    "design de interiores",
-    "inovação"
+    "furniture",
+    "design",
+    "interior"
    ],
-   "url": "https://thebestinmilan.com/events/milan-design-week"
-  },
-  "sda2026|competition|": {
-   "acronym": "SDA 2026",
-   "category": "produto",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": null,
-   "id": 46,
-   "kind": "competition",
-   "location": "online",
-   "name": "Superior Design Award 2026",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "product",
-    "industrial",
-    "design"
-   ],
-   "url": "https://www.superiordesignaward.com"
+   "url": "https://cdn.salonemilano.it/en/exhibitions"
   },
   "sds2027|event|": {
    "acronym": "SDS 2027",
@@ -5996,7 +6339,7 @@
   "sff2027|event|": {
    "acronym": "SFF 2027",
    "category": "moveis",
-   "deadline": "2027-02-09",
+   "deadline": "2027-05-31",
    "deadline_type": "registration",
    "event_date": "2027-02-09",
    "fee": null,
@@ -6008,10 +6351,10 @@
    "reminded": [],
    "topics": [
     "furniture",
-    "interior",
+    "interior design",
     "scandinavian design"
    ],
-   "url": "https://stockholmfurniturefair.se/en"
+   "url": "https://stockholmfurniturefair.se/en/start/stockholm-furniture-fair-returns-in-2027"
   },
   "sidewalk2027|event|": {
    "acronym": "Sidewalk 2027",
@@ -6072,47 +6415,25 @@
    ],
    "url": "https://www.sitaward.com/award/furniture-design"
   },
-  "skydesignawards2026|competition|": {
-   "acronym": "Sky Design Awards 2026",
-   "category": "grafico",
-   "deadline": "2026-12-31",
-   "deadline_type": "submission",
-   "event_date": null,
-   "fee": "null",
-   "id": 395,
-   "kind": "competition",
-   "location": "online",
-   "name": "Sky Design Awards 2026 – Regular Entry",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "architecture",
-    "design"
-   ],
-   "url": "https://www.instagram.com/skydesignawards?hl=en"
-  },
   "skydesignawards2027|competition|": {
    "acronym": "Sky Design Awards 2027",
    "category": "grafico",
-   "deadline": "2027-01-31",
+   "deadline": "2027-01-15",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
+   "fee": "valor aproximado",
    "id": 403,
    "kind": "competition",
-   "location": "Online, worldwide",
-   "name": "Sky Design Awards 2027 – Entry Deadline",
+   "location": "Online",
+   "name": "Sky Design Awards 2027",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "design",
-    "innovation"
+    "graphic",
+    "branding",
+    "visual"
    ],
-   "url": "https://www.instagram.com/skydesignawards?hl=en"
+   "url": "https://www.facebook.com/skydesignawards"
   },
   "sloughmotion2027|event|": {
    "acronym": "Slough Motion 2027",
@@ -6251,6 +6572,26 @@
    ],
    "url": "https://campaignbrief.com/global-tdc73-competition-kicks-off-with-new-call-for-entries-campaign-via-grafis-nusantara-early-bird-deadline-friday-22-january-2026"
   },
+  "tdc73competition2027|competition|": {
+   "acronym": "TDC73 Competition 2027",
+   "category": "grafico",
+   "deadline": "2027-03-05",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": null,
+   "id": 411,
+   "kind": "competition",
+   "location": "São Paulo, Brazil",
+   "name": "TDC73 Annual Competition 2027: Communication Design, Lettering and Type Design",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "communication design",
+    "lettering",
+    "typography"
+   ],
+   "url": "https://x.com/graphiccomp/status/2137541375105126628"
+  },
   "techleague202627|competition|": {
    "acronym": "Tech League 2026/27",
    "category": "uiux",
@@ -6280,17 +6621,17 @@
    "deadline": "2027-03-05",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "valor aproximado",
+   "fee": "null",
    "id": 350,
    "kind": "competition",
    "location": "Online",
-   "name": "The One Show 2027",
+   "name": "The One Show 2027 – Final Deadline",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "branding",
     "advertising",
-    "graphic design"
+    "branding",
+    "graphic"
    ],
    "url": "https://www.instagram.com/reel/Dg-udtVsAU1"
   },
@@ -6333,6 +6674,26 @@
     "innovation"
    ],
    "url": "https://www.infodesigners.eu/idea-awards/2027-tokyo-design-awards"
+  },
+  "undesignaward2027|competition|": {
+   "acronym": "un DESIGN AWARD 2027",
+   "category": "grafico",
+   "deadline": "2027-02-28",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": null,
+   "id": 448,
+   "kind": "competition",
+   "location": "online",
+   "name": "un DESIGN AWARD 2027 – Early Bird Deadline",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "graphic design",
+    "branding",
+    "illustration"
+   ],
+   "url": "https://bustler.net/competitions/10805/un-design-award-2027"
   },
   "ux3602027|event|": {
    "acronym": "UX360 2027",
@@ -6416,10 +6777,10 @@
   "uxconfbr2027|event|": {
    "acronym": "UXConf BR 2027",
    "category": "uiux",
-   "deadline": "2027-10-01",
+   "deadline": "2027-10-08",
    "deadline_type": "registration",
    "event_date": "2027-10-08",
-   "fee": "valor aproximado",
+   "fee": null,
    "id": 178,
    "kind": "event",
    "location": "Porto Alegre, Brasil",
@@ -6428,10 +6789,11 @@
    "reminded": [],
    "topics": [
     "ux",
-    "design",
-    "product"
+    "ui",
+    "design systems",
+    "product design"
    ],
-   "url": "https://www.uxconf.com.br"
+   "url": "https://www.sympla.com.br/evento/uxconf-br-2027/3598747"
   },
   "uxconvienna2027|event|": {
    "acronym": "UXCON Vienna 2027",
@@ -6479,10 +6841,10 @@
    "deadline": "2027-05-15",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "valor aproximado",
+   "fee": null,
    "id": 17,
    "kind": "competition",
-   "location": "online",
+   "location": "online (global)",
    "name": "UX Design Awards – Autumn 2027",
    "parent_conference": null,
    "reminded": [],
@@ -6581,17 +6943,16 @@
    "deadline": "2027-05-15",
    "deadline_type": "submission",
    "event_date": null,
-   "fee": "null",
+   "fee": null,
    "id": 118,
    "kind": "competition",
-   "location": "online",
-   "name": "UX Design Awards – Call for Entries 2027",
+   "location": "Berlin, Germany",
+   "name": "UX Design Awards 2027 – Global Call",
    "parent_conference": null,
    "reminded": [],
    "topics": [
-    "ux",
-    "ui",
-    "service design"
+    "user experience",
+    "digital product"
    ],
    "url": "https://ux-design-awards.com/enter"
   },
@@ -6697,39 +7058,16 @@
    ],
    "url": "https://www.femaleswitch.com/startup-events/tpost/top-startup-events-design-ux"
   },
-  "uxpa2027|call|": {
-   "acronym": "UXPA 2027",
-   "category": "uiux",
-   "deadline": "2026-12-31",
-   "deadline_type": "speaker",
-   "event_date": null,
-   "fee": "null",
-   "id": 366,
-   "kind": "call",
-   "location": "online",
-   "name": "UXPA International Conference 2027",
-   "parent_conference": null,
-   "reminded": [
-    14,
-    7,
-    2
-   ],
-   "topics": [
-    "ux",
-    "research"
-   ],
-   "url": "https://www.romanocog.com/blog/where-to-talk-about-ux-2027"
-  },
   "uxrotterdam2027|event|": {
    "acronym": "UX Rotterdam 2027",
    "category": "uiux",
    "deadline": "2027-04-22",
    "deadline_type": "registration",
    "event_date": "2027-04-22",
-   "fee": "null",
+   "fee": "gratuito | valor aproximado",
    "id": 303,
    "kind": "event",
-   "location": "Rotterdam, Netherlands",
+   "location": "Rotterdam, The Netherlands",
    "name": "UX Rotterdam 2027",
    "parent_conference": null,
    "reminded": [],
@@ -6759,6 +7097,26 @@
     "design thinking"
    ],
    "url": "https://uxscotland.net/call-sessions"
+  },
+  "verticalfest2027|competition|": {
+   "acronym": "Vertical Fest 2027",
+   "category": "motion",
+   "deadline": "2027-03-10",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "valor aproximado",
+   "id": 438,
+   "kind": "competition",
+   "location": "International (online submission)",
+   "name": "Vertical Fest 2027 – International Vertical Film Competition",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "motion design",
+    "film",
+    "competition"
+   ],
+   "url": "https://www.infodesigners.eu/motion-competitions/1"
   },
   "vifaexpo2027|event|": {
    "acronym": "Vifa Expo 2027",
@@ -6799,6 +7157,26 @@
    ],
    "url": "https://anpur.org.br/category/chamadas"
   },
+  "wga2027|competition|": {
+   "acronym": "WGA 2027",
+   "category": "motion",
+   "deadline": "2027-08-01",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "valor aproximado (US$ standard/student rates)",
+   "id": 433,
+   "kind": "competition",
+   "location": "Warsaw, Poland",
+   "name": "Warsaw Glitch Awards 2027 – 2D/3D Animation and Motion Design",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "2D animation",
+    "3D animation",
+    "motion design"
+   ],
+   "url": "https://firkavar.hu/drawing-contests/warsaw-glitch-awards-2027-animation-motion-design"
+  },
   "worldacademymotiondesign2027|workshop|": {
    "acronym": "World Academy Motion Design 2027",
    "category": "motion",
@@ -6818,6 +7196,25 @@
     "publicidade"
    ],
    "url": "https://www.findglocal.com/PT/Oeiras/717684068358603/World-Academy"
+  },
+  "wowa2027|competition|": {
+   "acronym": "WOWA 2027",
+   "category": "produto",
+   "deadline": "2027-02-25",
+   "deadline_type": "submission",
+   "event_date": null,
+   "fee": "valor aproximado",
+   "id": 423,
+   "kind": "competition",
+   "location": "New Zealand (various venues)",
+   "name": "World of WearableArt Competition 2027",
+   "parent_conference": null,
+   "reminded": [],
+   "topics": [
+    "wearable art",
+    "product design"
+   ],
+   "url": "https://portobelloprodutora.com/premios/world-of-wearableart-competition-2027"
   },
   "wuc2027qubikalist|event|": {
    "acronym": "WUC 2027 (Qubika list)",
@@ -6862,7 +7259,7 @@
   }
  },
  "ignored": [],
- "next_id": 411,
+ "next_id": 454,
  "next_sub": 1,
  "offset": 609526267,
  "subs": []
