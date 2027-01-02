@@ -1090,7 +1090,10 @@
    "location": "Capela do Alto, Brasil",
    "name": "Concurso Público para Designer Gráfico – Prefeitura de Capela do Alto",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "designer gráfico",
     "concursos públicos"
@@ -1495,7 +1498,9 @@
    "location": "Petrolina, Brasil",
    "name": "Concurso de Designer Gráfico – CONFEF",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "designer gráfico",
     "concurso público"
@@ -1918,7 +1923,10 @@
    "location": "online",
    "name": "Design Discovery Awards 2026 (Season 2)",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14,
+    7
+   ],
    "topics": [
     "furniture",
     "product",
@@ -3208,7 +3216,9 @@
    "location": "USA (online submission)",
    "name": "Happy Valley Animation Festival 2027 – Call for Entries",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "animation",
     "festival",
@@ -5959,7 +5969,9 @@
    "location": "online",
    "name": "Red Dot Award: Product Design 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "product",
     "industrial design",
@@ -6148,7 +6160,9 @@
    "location": "Rio de Janeiro, Brazil",
    "name": "Rio2C Mercado Audiovisual 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "audiovisual",
     "film",
@@ -6168,7 +6182,9 @@
    "location": "Rio de Janeiro, Brazil",
    "name": "Rio2C Pitching Editorial 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "editorial",
     "publishing",
@@ -6188,7 +6204,9 @@
    "location": "Rio de Janeiro, Brazil",
    "name": "Rio2C PitchingShow (Mercado da Música) 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "music",
     "artist",
@@ -6208,7 +6226,9 @@
    "location": "Rio de Janeiro, Brazil",
    "name": "Rio2C Pitching Talent 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "audiovisual",
     "content creation",
@@ -6427,7 +6447,9 @@
    "location": "Online",
    "name": "Sky Design Awards 2027",
    "parent_conference": null,
-   "reminded": [],
+   "reminded": [
+    14
+   ],
    "topics": [
     "graphic",
     "branding",
